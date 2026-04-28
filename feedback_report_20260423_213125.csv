@@ -1,0 +1,1001 @@
+id,text,timestamp,sentiment,sentiment_score,topic,department,source
+2108,The facility needs better maintenance,2026-04-23 21:31:24.592416,Positive,0.5,General Feedback,General,CSV Upload
+2107,Treatment plan was effective,2026-04-23 21:31:24.577304,Positive,0.6,Treatment Quality,General,CSV Upload
+2106,Appointment scheduling was efficient,2026-04-23 21:31:24.562220,Neutral,0.0,Waiting Time,General,CSV Upload
+2105,The nurse went above and beyond,2026-04-23 21:31:24.543770,Neutral,0.0,Staff Behavior,General,CSV Upload
+2104,Clean and organized facility,2026-04-23 21:31:24.529053,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2103,Doctor spent very little time with me,2026-04-23 21:31:24.517109,Negative,-0.171875,Waiting Time,General,CSV Upload
+2102,The billing process was confusing,2026-04-23 21:31:24.504316,Negative,-0.3,Billing,General,CSV Upload
+2101,Staff was compassionate and caring,2026-04-23 21:31:24.491343,Neutral,0.0,Staff Behavior,General,CSV Upload
+2100,Long wait times for test results,2026-04-23 21:31:24.478370,Neutral,-0.05,Waiting Time,General,CSV Upload
+2099,The procedure was explained clearly,2026-04-23 21:31:24.462185,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+2098,Great communication from the medical team,2026-04-23 21:31:24.454092,Positive,0.4,General Feedback,General,CSV Upload
+2097,The waiting area was dirty and uncomfortable,2026-04-23 21:31:24.441561,Negative,-0.55,Waiting Time,General,CSV Upload
+2096,My medication cost was surprisingly high,2026-04-23 21:31:24.430551,Positive,0.16,Billing,General,CSV Upload
+2095,The receptionist was very helpful and friendly,2026-04-23 21:31:24.421283,Positive,0.2875,Staff Behavior,General,CSV Upload
+2094,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:24.410462,Positive,0.75,Treatment Quality,General,CSV Upload
+2093,Hospital room was spotless and well-maintained,2026-04-23 21:31:24.394616,Neutral,0.0,General Feedback,General,CSV Upload
+2092,The nurses were rude and dismissive,2026-04-23 21:31:24.384783,Negative,-0.3,Staff Behavior,General,CSV Upload
+2091,Billing department made errors in my insurance claim,2026-04-23 21:31:24.374123,Neutral,0.0,Billing,General,CSV Upload
+2090,Had to wait over an hour for my appointment,2026-04-23 21:31:24.362318,Neutral,0.0,Waiting Time,General,CSV Upload
+2089,The doctor was amazing and very thorough,2026-04-23 21:31:24.350153,Positive,0.4,Staff Behavior,General,CSV Upload
+2088,The facility needs better maintenance,2026-04-23 21:31:24.075435,Positive,0.5,General Feedback,General,CSV Upload
+2087,Treatment plan was effective,2026-04-23 21:31:24.062288,Positive,0.6,Treatment Quality,General,CSV Upload
+2086,Appointment scheduling was efficient,2026-04-23 21:31:24.051620,Neutral,0.0,Waiting Time,General,CSV Upload
+2085,The nurse went above and beyond,2026-04-23 21:31:24.038741,Neutral,0.0,Staff Behavior,General,CSV Upload
+2084,Clean and organized facility,2026-04-23 21:31:24.026593,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2083,Doctor spent very little time with me,2026-04-23 21:31:24.012947,Negative,-0.171875,Waiting Time,General,CSV Upload
+2082,The billing process was confusing,2026-04-23 21:31:23.999874,Negative,-0.3,Billing,General,CSV Upload
+2081,Staff was compassionate and caring,2026-04-23 21:31:23.986760,Neutral,0.0,Staff Behavior,General,CSV Upload
+2080,Long wait times for test results,2026-04-23 21:31:23.974957,Neutral,-0.05,Waiting Time,General,CSV Upload
+2079,The procedure was explained clearly,2026-04-23 21:31:23.964970,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+2078,Great communication from the medical team,2026-04-23 21:31:23.956102,Positive,0.4,General Feedback,General,CSV Upload
+2077,The waiting area was dirty and uncomfortable,2026-04-23 21:31:23.945962,Negative,-0.55,Waiting Time,General,CSV Upload
+2076,My medication cost was surprisingly high,2026-04-23 21:31:23.933935,Positive,0.16,Billing,General,CSV Upload
+2075,The receptionist was very helpful and friendly,2026-04-23 21:31:23.925024,Positive,0.2875,Staff Behavior,General,CSV Upload
+2074,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:23.912746,Positive,0.75,Treatment Quality,General,CSV Upload
+2073,Hospital room was spotless and well-maintained,2026-04-23 21:31:23.899883,Neutral,0.0,General Feedback,General,CSV Upload
+2072,The nurses were rude and dismissive,2026-04-23 21:31:23.890382,Negative,-0.3,Staff Behavior,General,CSV Upload
+2071,Billing department made errors in my insurance claim,2026-04-23 21:31:23.880533,Neutral,0.0,Billing,General,CSV Upload
+2070,Had to wait over an hour for my appointment,2026-04-23 21:31:23.868424,Neutral,0.0,Waiting Time,General,CSV Upload
+2069,The doctor was amazing and very thorough,2026-04-23 21:31:23.855340,Positive,0.4,Staff Behavior,General,CSV Upload
+2068,The facility needs better maintenance,2026-04-23 21:31:23.588739,Positive,0.5,General Feedback,General,CSV Upload
+2067,Treatment plan was effective,2026-04-23 21:31:23.578944,Positive,0.6,Treatment Quality,General,CSV Upload
+2066,Appointment scheduling was efficient,2026-04-23 21:31:23.570645,Neutral,0.0,Waiting Time,General,CSV Upload
+2065,The nurse went above and beyond,2026-04-23 21:31:23.561146,Neutral,0.0,Staff Behavior,General,CSV Upload
+2064,Clean and organized facility,2026-04-23 21:31:23.551266,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2063,Doctor spent very little time with me,2026-04-23 21:31:23.543983,Negative,-0.171875,Waiting Time,General,CSV Upload
+2062,The billing process was confusing,2026-04-23 21:31:23.536328,Negative,-0.3,Billing,General,CSV Upload
+2061,Staff was compassionate and caring,2026-04-23 21:31:23.527732,Neutral,0.0,Staff Behavior,General,CSV Upload
+2060,Long wait times for test results,2026-04-23 21:31:23.518206,Neutral,-0.05,Waiting Time,General,CSV Upload
+2059,The procedure was explained clearly,2026-04-23 21:31:23.508984,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+2058,Great communication from the medical team,2026-04-23 21:31:23.497380,Positive,0.4,General Feedback,General,CSV Upload
+2057,The waiting area was dirty and uncomfortable,2026-04-23 21:31:23.486349,Negative,-0.55,Waiting Time,General,CSV Upload
+2056,My medication cost was surprisingly high,2026-04-23 21:31:23.471020,Positive,0.16,Billing,General,CSV Upload
+2055,The receptionist was very helpful and friendly,2026-04-23 21:31:23.456841,Positive,0.2875,Staff Behavior,General,CSV Upload
+2054,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:23.441452,Positive,0.75,Treatment Quality,General,CSV Upload
+2053,Hospital room was spotless and well-maintained,2026-04-23 21:31:23.426627,Neutral,0.0,General Feedback,General,CSV Upload
+2052,The nurses were rude and dismissive,2026-04-23 21:31:23.412179,Negative,-0.3,Staff Behavior,General,CSV Upload
+2051,Billing department made errors in my insurance claim,2026-04-23 21:31:23.399121,Neutral,0.0,Billing,General,CSV Upload
+2050,Had to wait over an hour for my appointment,2026-04-23 21:31:23.379746,Neutral,0.0,Waiting Time,General,CSV Upload
+2049,The doctor was amazing and very thorough,2026-04-23 21:31:23.366113,Positive,0.4,Staff Behavior,General,CSV Upload
+2048,The facility needs better maintenance,2026-04-23 21:31:23.076740,Positive,0.5,General Feedback,General,CSV Upload
+2047,Treatment plan was effective,2026-04-23 21:31:23.064722,Positive,0.6,Treatment Quality,General,CSV Upload
+2046,Appointment scheduling was efficient,2026-04-23 21:31:23.051317,Neutral,0.0,Waiting Time,General,CSV Upload
+2045,The nurse went above and beyond,2026-04-23 21:31:23.039101,Neutral,0.0,Staff Behavior,General,CSV Upload
+2044,Clean and organized facility,2026-04-23 21:31:23.025238,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2043,Doctor spent very little time with me,2026-04-23 21:31:23.011992,Negative,-0.171875,Waiting Time,General,CSV Upload
+2042,The billing process was confusing,2026-04-23 21:31:22.998936,Negative,-0.3,Billing,General,CSV Upload
+2041,Staff was compassionate and caring,2026-04-23 21:31:22.985962,Neutral,0.0,Staff Behavior,General,CSV Upload
+2040,Long wait times for test results,2026-04-23 21:31:22.976474,Neutral,-0.05,Waiting Time,General,CSV Upload
+2039,The procedure was explained clearly,2026-04-23 21:31:22.964795,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+2038,Great communication from the medical team,2026-04-23 21:31:22.955242,Positive,0.4,General Feedback,General,CSV Upload
+2037,The waiting area was dirty and uncomfortable,2026-04-23 21:31:22.943808,Negative,-0.55,Waiting Time,General,CSV Upload
+2036,My medication cost was surprisingly high,2026-04-23 21:31:22.934040,Positive,0.16,Billing,General,CSV Upload
+2035,The receptionist was very helpful and friendly,2026-04-23 21:31:22.923530,Positive,0.2875,Staff Behavior,General,CSV Upload
+2034,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:22.911760,Positive,0.75,Treatment Quality,General,CSV Upload
+2033,Hospital room was spotless and well-maintained,2026-04-23 21:31:22.901310,Neutral,0.0,General Feedback,General,CSV Upload
+2032,The nurses were rude and dismissive,2026-04-23 21:31:22.891577,Negative,-0.3,Staff Behavior,General,CSV Upload
+2031,Billing department made errors in my insurance claim,2026-04-23 21:31:22.880909,Neutral,0.0,Billing,General,CSV Upload
+2030,Had to wait over an hour for my appointment,2026-04-23 21:31:22.868466,Neutral,0.0,Waiting Time,General,CSV Upload
+2029,The doctor was amazing and very thorough,2026-04-23 21:31:22.857346,Positive,0.4,Staff Behavior,General,CSV Upload
+2028,The facility needs better maintenance,2026-04-23 21:31:22.589663,Positive,0.5,General Feedback,General,CSV Upload
+2027,Treatment plan was effective,2026-04-23 21:31:22.575123,Positive,0.6,Treatment Quality,General,CSV Upload
+2026,Appointment scheduling was efficient,2026-04-23 21:31:22.562090,Neutral,0.0,Waiting Time,General,CSV Upload
+2025,The nurse went above and beyond,2026-04-23 21:31:22.549755,Neutral,0.0,Staff Behavior,General,CSV Upload
+2024,Clean and organized facility,2026-04-23 21:31:22.536160,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2023,Doctor spent very little time with me,2026-04-23 21:31:22.524048,Negative,-0.171875,Waiting Time,General,CSV Upload
+2022,The billing process was confusing,2026-04-23 21:31:22.511443,Negative,-0.3,Billing,General,CSV Upload
+2021,Staff was compassionate and caring,2026-04-23 21:31:22.497290,Neutral,0.0,Staff Behavior,General,CSV Upload
+2020,Long wait times for test results,2026-04-23 21:31:22.485194,Neutral,-0.05,Waiting Time,General,CSV Upload
+2019,The procedure was explained clearly,2026-04-23 21:31:22.473447,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+2018,Great communication from the medical team,2026-04-23 21:31:22.463356,Positive,0.4,General Feedback,General,CSV Upload
+2017,The waiting area was dirty and uncomfortable,2026-04-23 21:31:22.451326,Negative,-0.55,Waiting Time,General,CSV Upload
+2016,My medication cost was surprisingly high,2026-04-23 21:31:22.441379,Positive,0.16,Billing,General,CSV Upload
+2015,The receptionist was very helpful and friendly,2026-04-23 21:31:22.430057,Positive,0.2875,Staff Behavior,General,CSV Upload
+2014,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:22.420466,Positive,0.75,Treatment Quality,General,CSV Upload
+2013,Hospital room was spotless and well-maintained,2026-04-23 21:31:22.409467,Neutral,0.0,General Feedback,General,CSV Upload
+2012,The nurses were rude and dismissive,2026-04-23 21:31:22.399907,Negative,-0.3,Staff Behavior,General,CSV Upload
+2011,Billing department made errors in my insurance claim,2026-04-23 21:31:22.387698,Neutral,0.0,Billing,General,CSV Upload
+2010,Had to wait over an hour for my appointment,2026-04-23 21:31:22.375528,Neutral,0.0,Waiting Time,General,CSV Upload
+2009,The doctor was amazing and very thorough,2026-04-23 21:31:22.361743,Positive,0.4,Staff Behavior,General,CSV Upload
+2008,The facility needs better maintenance,2026-04-23 21:31:22.087981,Positive,0.5,General Feedback,General,CSV Upload
+2007,Treatment plan was effective,2026-04-23 21:31:22.073681,Positive,0.6,Treatment Quality,General,CSV Upload
+2006,Appointment scheduling was efficient,2026-04-23 21:31:22.061692,Neutral,0.0,Waiting Time,General,CSV Upload
+2005,The nurse went above and beyond,2026-04-23 21:31:22.049008,Neutral,0.0,Staff Behavior,General,CSV Upload
+2004,Clean and organized facility,2026-04-23 21:31:22.036359,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+2003,Doctor spent very little time with me,2026-04-23 21:31:22.025407,Negative,-0.171875,Waiting Time,General,CSV Upload
+2002,The billing process was confusing,2026-04-23 21:31:22.016883,Negative,-0.3,Billing,General,CSV Upload
+2001,Staff was compassionate and caring,2026-04-23 21:31:22.007102,Neutral,0.0,Staff Behavior,General,CSV Upload
+2000,Long wait times for test results,2026-04-23 21:31:21.996416,Neutral,-0.05,Waiting Time,General,CSV Upload
+1999,The procedure was explained clearly,2026-04-23 21:31:21.983721,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1998,Great communication from the medical team,2026-04-23 21:31:21.975637,Positive,0.4,General Feedback,General,CSV Upload
+1997,The waiting area was dirty and uncomfortable,2026-04-23 21:31:21.965027,Negative,-0.55,Waiting Time,General,CSV Upload
+1996,My medication cost was surprisingly high,2026-04-23 21:31:21.951525,Positive,0.16,Billing,General,CSV Upload
+1995,The receptionist was very helpful and friendly,2026-04-23 21:31:21.942909,Positive,0.2875,Staff Behavior,General,CSV Upload
+1994,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:21.929237,Positive,0.75,Treatment Quality,General,CSV Upload
+1993,Hospital room was spotless and well-maintained,2026-04-23 21:31:21.920154,Neutral,0.0,General Feedback,General,CSV Upload
+1992,The nurses were rude and dismissive,2026-04-23 21:31:21.910301,Negative,-0.3,Staff Behavior,General,CSV Upload
+1991,Billing department made errors in my insurance claim,2026-04-23 21:31:21.899216,Neutral,0.0,Billing,General,CSV Upload
+1990,Had to wait over an hour for my appointment,2026-04-23 21:31:21.888726,Neutral,0.0,Waiting Time,General,CSV Upload
+1989,The doctor was amazing and very thorough,2026-04-23 21:31:21.869447,Positive,0.4,Staff Behavior,General,CSV Upload
+1988,The facility needs better maintenance,2026-04-23 21:31:21.601647,Positive,0.5,General Feedback,General,CSV Upload
+1987,Treatment plan was effective,2026-04-23 21:31:21.589115,Positive,0.6,Treatment Quality,General,CSV Upload
+1986,Appointment scheduling was efficient,2026-04-23 21:31:21.577057,Neutral,0.0,Waiting Time,General,CSV Upload
+1985,The nurse went above and beyond,2026-04-23 21:31:21.564917,Neutral,0.0,Staff Behavior,General,CSV Upload
+1984,Clean and organized facility,2026-04-23 21:31:21.553134,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1983,Doctor spent very little time with me,2026-04-23 21:31:21.538876,Negative,-0.171875,Waiting Time,General,CSV Upload
+1982,The billing process was confusing,2026-04-23 21:31:21.526540,Negative,-0.3,Billing,General,CSV Upload
+1981,Staff was compassionate and caring,2026-04-23 21:31:21.513161,Neutral,0.0,Staff Behavior,General,CSV Upload
+1980,Long wait times for test results,2026-04-23 21:31:21.499222,Neutral,-0.05,Waiting Time,General,CSV Upload
+1979,The procedure was explained clearly,2026-04-23 21:31:21.486192,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1978,Great communication from the medical team,2026-04-23 21:31:21.476816,Positive,0.4,General Feedback,General,CSV Upload
+1977,The waiting area was dirty and uncomfortable,2026-04-23 21:31:21.465619,Negative,-0.55,Waiting Time,General,CSV Upload
+1976,My medication cost was surprisingly high,2026-04-23 21:31:21.454569,Positive,0.16,Billing,General,CSV Upload
+1975,The receptionist was very helpful and friendly,2026-04-23 21:31:21.438615,Positive,0.2875,Staff Behavior,General,CSV Upload
+1974,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:21.425852,Positive,0.75,Treatment Quality,General,CSV Upload
+1973,Hospital room was spotless and well-maintained,2026-04-23 21:31:21.412139,Neutral,0.0,General Feedback,General,CSV Upload
+1972,The nurses were rude and dismissive,2026-04-23 21:31:21.400014,Negative,-0.3,Staff Behavior,General,CSV Upload
+1971,Billing department made errors in my insurance claim,2026-04-23 21:31:21.386412,Neutral,0.0,Billing,General,CSV Upload
+1970,Had to wait over an hour for my appointment,2026-04-23 21:31:21.373520,Neutral,0.0,Waiting Time,General,CSV Upload
+1969,The doctor was amazing and very thorough,2026-04-23 21:31:21.357270,Positive,0.4,Staff Behavior,General,CSV Upload
+1968,The facility needs better maintenance,2026-04-23 21:31:21.080647,Positive,0.5,General Feedback,General,CSV Upload
+1967,Treatment plan was effective,2026-04-23 21:31:21.072446,Positive,0.6,Treatment Quality,General,CSV Upload
+1966,Appointment scheduling was efficient,2026-04-23 21:31:21.063101,Neutral,0.0,Waiting Time,General,CSV Upload
+1965,The nurse went above and beyond,2026-04-23 21:31:21.054426,Neutral,0.0,Staff Behavior,General,CSV Upload
+1964,Clean and organized facility,2026-04-23 21:31:21.043542,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1963,Doctor spent very little time with me,2026-04-23 21:31:21.033811,Negative,-0.171875,Waiting Time,General,CSV Upload
+1962,The billing process was confusing,2026-04-23 21:31:21.023837,Negative,-0.3,Billing,General,CSV Upload
+1961,Staff was compassionate and caring,2026-04-23 21:31:21.001598,Neutral,0.0,Staff Behavior,General,CSV Upload
+1960,Long wait times for test results,2026-04-23 21:31:20.991759,Neutral,-0.05,Waiting Time,General,CSV Upload
+1959,The procedure was explained clearly,2026-04-23 21:31:20.979226,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1958,Great communication from the medical team,2026-04-23 21:31:20.965169,Positive,0.4,General Feedback,General,CSV Upload
+1957,The waiting area was dirty and uncomfortable,2026-04-23 21:31:20.942010,Negative,-0.55,Waiting Time,General,CSV Upload
+1956,My medication cost was surprisingly high,2026-04-23 21:31:20.926990,Positive,0.16,Billing,General,CSV Upload
+1955,The receptionist was very helpful and friendly,2026-04-23 21:31:20.911888,Positive,0.2875,Staff Behavior,General,CSV Upload
+1954,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:20.897274,Positive,0.75,Treatment Quality,General,CSV Upload
+1953,Hospital room was spotless and well-maintained,2026-04-23 21:31:20.879629,Neutral,0.0,General Feedback,General,CSV Upload
+1952,The nurses were rude and dismissive,2026-04-23 21:31:20.868872,Negative,-0.3,Staff Behavior,General,CSV Upload
+1951,Billing department made errors in my insurance claim,2026-04-23 21:31:20.854387,Neutral,0.0,Billing,General,CSV Upload
+1950,Had to wait over an hour for my appointment,2026-04-23 21:31:20.836076,Neutral,0.0,Waiting Time,General,CSV Upload
+1949,The doctor was amazing and very thorough,2026-04-23 21:31:20.821755,Positive,0.4,Staff Behavior,General,CSV Upload
+1948,The facility needs better maintenance,2026-04-23 21:31:20.549772,Positive,0.5,General Feedback,General,CSV Upload
+1947,Treatment plan was effective,2026-04-23 21:31:20.536040,Positive,0.6,Treatment Quality,General,CSV Upload
+1946,Appointment scheduling was efficient,2026-04-23 21:31:20.522365,Neutral,0.0,Waiting Time,General,CSV Upload
+1945,The nurse went above and beyond,2026-04-23 21:31:20.507500,Neutral,0.0,Staff Behavior,General,CSV Upload
+1944,Clean and organized facility,2026-04-23 21:31:20.496775,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1943,Doctor spent very little time with me,2026-04-23 21:31:20.483676,Negative,-0.171875,Waiting Time,General,CSV Upload
+1942,The billing process was confusing,2026-04-23 21:31:20.469387,Negative,-0.3,Billing,General,CSV Upload
+1941,Staff was compassionate and caring,2026-04-23 21:31:20.451777,Neutral,0.0,Staff Behavior,General,CSV Upload
+1940,Long wait times for test results,2026-04-23 21:31:20.437769,Neutral,-0.05,Waiting Time,General,CSV Upload
+1939,The procedure was explained clearly,2026-04-23 21:31:20.423743,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1938,Great communication from the medical team,2026-04-23 21:31:20.411461,Positive,0.4,General Feedback,General,CSV Upload
+1937,The waiting area was dirty and uncomfortable,2026-04-23 21:31:20.399939,Negative,-0.55,Waiting Time,General,CSV Upload
+1936,My medication cost was surprisingly high,2026-04-23 21:31:20.391581,Positive,0.16,Billing,General,CSV Upload
+1935,The receptionist was very helpful and friendly,2026-04-23 21:31:20.380055,Positive,0.2875,Staff Behavior,General,CSV Upload
+1934,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:20.366301,Positive,0.75,Treatment Quality,General,CSV Upload
+1933,Hospital room was spotless and well-maintained,2026-04-23 21:31:20.351903,Neutral,0.0,General Feedback,General,CSV Upload
+1932,The nurses were rude and dismissive,2026-04-23 21:31:20.339051,Negative,-0.3,Staff Behavior,General,CSV Upload
+1931,Billing department made errors in my insurance claim,2026-04-23 21:31:20.327070,Neutral,0.0,Billing,General,CSV Upload
+1930,Had to wait over an hour for my appointment,2026-04-23 21:31:20.312258,Neutral,0.0,Waiting Time,General,CSV Upload
+1929,The doctor was amazing and very thorough,2026-04-23 21:31:20.294268,Positive,0.4,Staff Behavior,General,CSV Upload
+1928,The facility needs better maintenance,2026-04-23 21:31:20.011936,Positive,0.5,General Feedback,General,CSV Upload
+1927,Treatment plan was effective,2026-04-23 21:31:20.005655,Positive,0.6,Treatment Quality,General,CSV Upload
+1926,Appointment scheduling was efficient,2026-04-23 21:31:19.996593,Neutral,0.0,Waiting Time,General,CSV Upload
+1925,The nurse went above and beyond,2026-04-23 21:31:19.986149,Neutral,0.0,Staff Behavior,General,CSV Upload
+1924,Clean and organized facility,2026-04-23 21:31:19.976800,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1923,Doctor spent very little time with me,2026-04-23 21:31:19.966881,Negative,-0.171875,Waiting Time,General,CSV Upload
+1922,The billing process was confusing,2026-04-23 21:31:19.956097,Negative,-0.3,Billing,General,CSV Upload
+1921,Staff was compassionate and caring,2026-04-23 21:31:19.944196,Neutral,0.0,Staff Behavior,General,CSV Upload
+1920,Long wait times for test results,2026-04-23 21:31:19.933227,Neutral,-0.05,Waiting Time,General,CSV Upload
+1919,The procedure was explained clearly,2026-04-23 21:31:19.918645,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1918,Great communication from the medical team,2026-04-23 21:31:19.904790,Positive,0.4,General Feedback,General,CSV Upload
+1917,The waiting area was dirty and uncomfortable,2026-04-23 21:31:19.892642,Negative,-0.55,Waiting Time,General,CSV Upload
+1916,My medication cost was surprisingly high,2026-04-23 21:31:19.879709,Positive,0.16,Billing,General,CSV Upload
+1915,The receptionist was very helpful and friendly,2026-04-23 21:31:19.863297,Positive,0.2875,Staff Behavior,General,CSV Upload
+1914,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:19.851558,Positive,0.75,Treatment Quality,General,CSV Upload
+1913,Hospital room was spotless and well-maintained,2026-04-23 21:31:19.839580,Neutral,0.0,General Feedback,General,CSV Upload
+1912,The nurses were rude and dismissive,2026-04-23 21:31:19.825846,Negative,-0.3,Staff Behavior,General,CSV Upload
+1911,Billing department made errors in my insurance claim,2026-04-23 21:31:19.812034,Neutral,0.0,Billing,General,CSV Upload
+1910,Had to wait over an hour for my appointment,2026-04-23 21:31:19.801071,Neutral,0.0,Waiting Time,General,CSV Upload
+1909,The doctor was amazing and very thorough,2026-04-23 21:31:19.786333,Positive,0.4,Staff Behavior,General,CSV Upload
+1908,The facility needs better maintenance,2026-04-23 21:31:19.494065,Positive,0.5,General Feedback,General,CSV Upload
+1907,Treatment plan was effective,2026-04-23 21:31:19.479151,Positive,0.6,Treatment Quality,General,CSV Upload
+1906,Appointment scheduling was efficient,2026-04-23 21:31:19.468272,Neutral,0.0,Waiting Time,General,CSV Upload
+1905,The nurse went above and beyond,2026-04-23 21:31:19.451921,Neutral,0.0,Staff Behavior,General,CSV Upload
+1904,Clean and organized facility,2026-04-23 21:31:19.438903,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1903,Doctor spent very little time with me,2026-04-23 21:31:19.426730,Negative,-0.171875,Waiting Time,General,CSV Upload
+1902,The billing process was confusing,2026-04-23 21:31:19.411928,Negative,-0.3,Billing,General,CSV Upload
+1901,Staff was compassionate and caring,2026-04-23 21:31:19.401013,Neutral,0.0,Staff Behavior,General,CSV Upload
+1900,Long wait times for test results,2026-04-23 21:31:19.388700,Neutral,-0.05,Waiting Time,General,CSV Upload
+1899,The procedure was explained clearly,2026-04-23 21:31:19.376684,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1898,Great communication from the medical team,2026-04-23 21:31:19.360121,Positive,0.4,General Feedback,General,CSV Upload
+1897,The waiting area was dirty and uncomfortable,2026-04-23 21:31:19.346073,Negative,-0.55,Waiting Time,General,CSV Upload
+1896,My medication cost was surprisingly high,2026-04-23 21:31:19.330336,Positive,0.16,Billing,General,CSV Upload
+1895,The receptionist was very helpful and friendly,2026-04-23 21:31:19.314692,Positive,0.2875,Staff Behavior,General,CSV Upload
+1894,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:19.301388,Positive,0.75,Treatment Quality,General,CSV Upload
+1893,Hospital room was spotless and well-maintained,2026-04-23 21:31:19.293746,Neutral,0.0,General Feedback,General,CSV Upload
+1892,The nurses were rude and dismissive,2026-04-23 21:31:19.281444,Negative,-0.3,Staff Behavior,General,CSV Upload
+1891,Billing department made errors in my insurance claim,2026-04-23 21:31:19.268453,Neutral,0.0,Billing,General,CSV Upload
+1890,Had to wait over an hour for my appointment,2026-04-23 21:31:19.254909,Neutral,0.0,Waiting Time,General,CSV Upload
+1889,The doctor was amazing and very thorough,2026-04-23 21:31:19.238103,Positive,0.4,Staff Behavior,General,CSV Upload
+1888,The facility needs better maintenance,2026-04-23 21:31:18.959951,Positive,0.5,General Feedback,General,CSV Upload
+1887,Treatment plan was effective,2026-04-23 21:31:18.947929,Positive,0.6,Treatment Quality,General,CSV Upload
+1886,Appointment scheduling was efficient,2026-04-23 21:31:18.936240,Neutral,0.0,Waiting Time,General,CSV Upload
+1885,The nurse went above and beyond,2026-04-23 21:31:18.925253,Neutral,0.0,Staff Behavior,General,CSV Upload
+1884,Clean and organized facility,2026-04-23 21:31:18.911851,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1883,Doctor spent very little time with me,2026-04-23 21:31:18.899815,Negative,-0.171875,Waiting Time,General,CSV Upload
+1882,The billing process was confusing,2026-04-23 21:31:18.880036,Negative,-0.3,Billing,General,CSV Upload
+1881,Staff was compassionate and caring,2026-04-23 21:31:18.868645,Neutral,0.0,Staff Behavior,General,CSV Upload
+1880,Long wait times for test results,2026-04-23 21:31:18.854492,Neutral,-0.05,Waiting Time,General,CSV Upload
+1879,The procedure was explained clearly,2026-04-23 21:31:18.840762,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1878,Great communication from the medical team,2026-04-23 21:31:18.826876,Positive,0.4,General Feedback,General,CSV Upload
+1877,The waiting area was dirty and uncomfortable,2026-04-23 21:31:18.809829,Negative,-0.55,Waiting Time,General,CSV Upload
+1876,My medication cost was surprisingly high,2026-04-23 21:31:18.796495,Positive,0.16,Billing,General,CSV Upload
+1875,The receptionist was very helpful and friendly,2026-04-23 21:31:18.784300,Positive,0.2875,Staff Behavior,General,CSV Upload
+1874,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:18.770099,Positive,0.75,Treatment Quality,General,CSV Upload
+1873,Hospital room was spotless and well-maintained,2026-04-23 21:31:18.756020,Neutral,0.0,General Feedback,General,CSV Upload
+1872,The nurses were rude and dismissive,2026-04-23 21:31:18.739366,Negative,-0.3,Staff Behavior,General,CSV Upload
+1871,Billing department made errors in my insurance claim,2026-04-23 21:31:18.726210,Neutral,0.0,Billing,General,CSV Upload
+1870,Had to wait over an hour for my appointment,2026-04-23 21:31:18.712179,Neutral,0.0,Waiting Time,General,CSV Upload
+1869,The doctor was amazing and very thorough,2026-04-23 21:31:18.696895,Positive,0.4,Staff Behavior,General,CSV Upload
+1868,The facility needs better maintenance,2026-04-23 21:31:18.429733,Positive,0.5,General Feedback,General,CSV Upload
+1867,Treatment plan was effective,2026-04-23 21:31:18.416982,Positive,0.6,Treatment Quality,General,CSV Upload
+1866,Appointment scheduling was efficient,2026-04-23 21:31:18.404506,Neutral,0.0,Waiting Time,General,CSV Upload
+1865,The nurse went above and beyond,2026-04-23 21:31:18.395674,Neutral,0.0,Staff Behavior,General,CSV Upload
+1864,Clean and organized facility,2026-04-23 21:31:18.386113,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1863,Doctor spent very little time with me,2026-04-23 21:31:18.375351,Negative,-0.171875,Waiting Time,General,CSV Upload
+1862,The billing process was confusing,2026-04-23 21:31:18.361858,Negative,-0.3,Billing,General,CSV Upload
+1861,Staff was compassionate and caring,2026-04-23 21:31:18.349368,Neutral,0.0,Staff Behavior,General,CSV Upload
+1860,Long wait times for test results,2026-04-23 21:31:18.335886,Neutral,-0.05,Waiting Time,General,CSV Upload
+1859,The procedure was explained clearly,2026-04-23 21:31:18.323805,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1858,Great communication from the medical team,2026-04-23 21:31:18.310130,Positive,0.4,General Feedback,General,CSV Upload
+1857,The waiting area was dirty and uncomfortable,2026-04-23 21:31:18.299458,Negative,-0.55,Waiting Time,General,CSV Upload
+1856,My medication cost was surprisingly high,2026-04-23 21:31:18.288691,Positive,0.16,Billing,General,CSV Upload
+1855,The receptionist was very helpful and friendly,2026-04-23 21:31:18.276798,Positive,0.2875,Staff Behavior,General,CSV Upload
+1854,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:18.264698,Positive,0.75,Treatment Quality,General,CSV Upload
+1853,Hospital room was spotless and well-maintained,2026-04-23 21:31:18.255322,Neutral,0.0,General Feedback,General,CSV Upload
+1852,The nurses were rude and dismissive,2026-04-23 21:31:18.244065,Negative,-0.3,Staff Behavior,General,CSV Upload
+1851,Billing department made errors in my insurance claim,2026-04-23 21:31:18.233608,Neutral,0.0,Billing,General,CSV Upload
+1850,Had to wait over an hour for my appointment,2026-04-23 21:31:18.218342,Neutral,0.0,Waiting Time,General,CSV Upload
+1849,The doctor was amazing and very thorough,2026-04-23 21:31:18.204305,Positive,0.4,Staff Behavior,General,CSV Upload
+1848,The facility needs better maintenance,2026-04-23 21:31:17.941447,Positive,0.5,General Feedback,General,CSV Upload
+1847,Treatment plan was effective,2026-04-23 21:31:17.929153,Positive,0.6,Treatment Quality,General,CSV Upload
+1846,Appointment scheduling was efficient,2026-04-23 21:31:17.914749,Neutral,0.0,Waiting Time,General,CSV Upload
+1845,The nurse went above and beyond,2026-04-23 21:31:17.904656,Neutral,0.0,Staff Behavior,General,CSV Upload
+1844,Clean and organized facility,2026-04-23 21:31:17.892693,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1843,Doctor spent very little time with me,2026-04-23 21:31:17.879353,Negative,-0.171875,Waiting Time,General,CSV Upload
+1842,The billing process was confusing,2026-04-23 21:31:17.867507,Negative,-0.3,Billing,General,CSV Upload
+1841,Staff was compassionate and caring,2026-04-23 21:31:17.852698,Neutral,0.0,Staff Behavior,General,CSV Upload
+1840,Long wait times for test results,2026-04-23 21:31:17.838646,Neutral,-0.05,Waiting Time,General,CSV Upload
+1839,The procedure was explained clearly,2026-04-23 21:31:17.823487,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1838,Great communication from the medical team,2026-04-23 21:31:17.810025,Positive,0.4,General Feedback,General,CSV Upload
+1837,The waiting area was dirty and uncomfortable,2026-04-23 21:31:17.796362,Negative,-0.55,Waiting Time,General,CSV Upload
+1836,My medication cost was surprisingly high,2026-04-23 21:31:17.781261,Positive,0.16,Billing,General,CSV Upload
+1835,The receptionist was very helpful and friendly,2026-04-23 21:31:17.761891,Positive,0.2875,Staff Behavior,General,CSV Upload
+1834,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:17.751666,Positive,0.75,Treatment Quality,General,CSV Upload
+1833,Hospital room was spotless and well-maintained,2026-04-23 21:31:17.738827,Neutral,0.0,General Feedback,General,CSV Upload
+1832,The nurses were rude and dismissive,2026-04-23 21:31:17.727246,Negative,-0.3,Staff Behavior,General,CSV Upload
+1831,Billing department made errors in my insurance claim,2026-04-23 21:31:17.714977,Neutral,0.0,Billing,General,CSV Upload
+1830,Had to wait over an hour for my appointment,2026-04-23 21:31:17.703366,Neutral,0.0,Waiting Time,General,CSV Upload
+1829,The doctor was amazing and very thorough,2026-04-23 21:31:17.683764,Positive,0.4,Staff Behavior,General,CSV Upload
+1828,The facility needs better maintenance,2026-04-23 21:31:17.411023,Positive,0.5,General Feedback,General,CSV Upload
+1827,Treatment plan was effective,2026-04-23 21:31:17.396012,Positive,0.6,Treatment Quality,General,CSV Upload
+1826,Appointment scheduling was efficient,2026-04-23 21:31:17.383115,Neutral,0.0,Waiting Time,General,CSV Upload
+1825,The nurse went above and beyond,2026-04-23 21:31:17.368411,Neutral,0.0,Staff Behavior,General,CSV Upload
+1824,Clean and organized facility,2026-04-23 21:31:17.357571,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1823,Doctor spent very little time with me,2026-04-23 21:31:17.346454,Negative,-0.171875,Waiting Time,General,CSV Upload
+1822,The billing process was confusing,2026-04-23 21:31:17.333787,Negative,-0.3,Billing,General,CSV Upload
+1821,Staff was compassionate and caring,2026-04-23 21:31:17.318294,Neutral,0.0,Staff Behavior,General,CSV Upload
+1820,Long wait times for test results,2026-04-23 21:31:17.307490,Neutral,-0.05,Waiting Time,General,CSV Upload
+1819,The procedure was explained clearly,2026-04-23 21:31:17.293623,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1818,Great communication from the medical team,2026-04-23 21:31:17.280217,Positive,0.4,General Feedback,General,CSV Upload
+1817,The waiting area was dirty and uncomfortable,2026-04-23 21:31:17.266840,Negative,-0.55,Waiting Time,General,CSV Upload
+1816,My medication cost was surprisingly high,2026-04-23 21:31:17.247698,Positive,0.16,Billing,General,CSV Upload
+1815,The receptionist was very helpful and friendly,2026-04-23 21:31:17.233117,Positive,0.2875,Staff Behavior,General,CSV Upload
+1814,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:17.214706,Positive,0.75,Treatment Quality,General,CSV Upload
+1813,Hospital room was spotless and well-maintained,2026-04-23 21:31:17.199148,Neutral,0.0,General Feedback,General,CSV Upload
+1812,The nurses were rude and dismissive,2026-04-23 21:31:17.184128,Negative,-0.3,Staff Behavior,General,CSV Upload
+1811,Billing department made errors in my insurance claim,2026-04-23 21:31:17.166811,Neutral,0.0,Billing,General,CSV Upload
+1810,Had to wait over an hour for my appointment,2026-04-23 21:31:17.154417,Neutral,0.0,Waiting Time,General,CSV Upload
+1809,The doctor was amazing and very thorough,2026-04-23 21:31:17.139449,Positive,0.4,Staff Behavior,General,CSV Upload
+1808,The facility needs better maintenance,2026-04-23 21:31:16.844278,Positive,0.5,General Feedback,General,CSV Upload
+1807,Treatment plan was effective,2026-04-23 21:31:16.828901,Positive,0.6,Treatment Quality,General,CSV Upload
+1806,Appointment scheduling was efficient,2026-04-23 21:31:16.813087,Neutral,0.0,Waiting Time,General,CSV Upload
+1805,The nurse went above and beyond,2026-04-23 21:31:16.800154,Neutral,0.0,Staff Behavior,General,CSV Upload
+1804,Clean and organized facility,2026-04-23 21:31:16.786865,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1803,Doctor spent very little time with me,2026-04-23 21:31:16.773813,Negative,-0.171875,Waiting Time,General,CSV Upload
+1802,The billing process was confusing,2026-04-23 21:31:16.761617,Negative,-0.3,Billing,General,CSV Upload
+1801,Staff was compassionate and caring,2026-04-23 21:31:16.747346,Neutral,0.0,Staff Behavior,General,CSV Upload
+1800,Long wait times for test results,2026-04-23 21:31:16.736105,Neutral,-0.05,Waiting Time,General,CSV Upload
+1799,The procedure was explained clearly,2026-04-23 21:31:16.721981,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1798,Great communication from the medical team,2026-04-23 21:31:16.668959,Positive,0.4,General Feedback,General,CSV Upload
+1797,The waiting area was dirty and uncomfortable,2026-04-23 21:31:16.651375,Negative,-0.55,Waiting Time,General,CSV Upload
+1796,My medication cost was surprisingly high,2026-04-23 21:31:16.633015,Positive,0.16,Billing,General,CSV Upload
+1795,The receptionist was very helpful and friendly,2026-04-23 21:31:16.618174,Positive,0.2875,Staff Behavior,General,CSV Upload
+1794,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:16.605222,Positive,0.75,Treatment Quality,General,CSV Upload
+1793,Hospital room was spotless and well-maintained,2026-04-23 21:31:16.586574,Neutral,0.0,General Feedback,General,CSV Upload
+1792,The nurses were rude and dismissive,2026-04-23 21:31:16.573592,Negative,-0.3,Staff Behavior,General,CSV Upload
+1791,Billing department made errors in my insurance claim,2026-04-23 21:31:16.557287,Neutral,0.0,Billing,General,CSV Upload
+1790,Had to wait over an hour for my appointment,2026-04-23 21:31:16.541834,Neutral,0.0,Waiting Time,General,CSV Upload
+1789,The doctor was amazing and very thorough,2026-04-23 21:31:16.526898,Positive,0.4,Staff Behavior,General,CSV Upload
+1788,The facility needs better maintenance,2026-04-23 21:31:16.263179,Positive,0.5,General Feedback,General,CSV Upload
+1787,Treatment plan was effective,2026-04-23 21:31:16.249058,Positive,0.6,Treatment Quality,General,CSV Upload
+1786,Appointment scheduling was efficient,2026-04-23 21:31:16.237182,Neutral,0.0,Waiting Time,General,CSV Upload
+1785,The nurse went above and beyond,2026-04-23 21:31:16.225063,Neutral,0.0,Staff Behavior,General,CSV Upload
+1784,Clean and organized facility,2026-04-23 21:31:16.209922,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1783,Doctor spent very little time with me,2026-04-23 21:31:16.197466,Negative,-0.171875,Waiting Time,General,CSV Upload
+1782,The billing process was confusing,2026-04-23 21:31:16.186690,Negative,-0.3,Billing,General,CSV Upload
+1781,Staff was compassionate and caring,2026-04-23 21:31:16.176886,Neutral,0.0,Staff Behavior,General,CSV Upload
+1780,Long wait times for test results,2026-04-23 21:31:16.164608,Neutral,-0.05,Waiting Time,General,CSV Upload
+1779,The procedure was explained clearly,2026-04-23 21:31:16.152756,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1778,Great communication from the medical team,2026-04-23 21:31:16.138647,Positive,0.4,General Feedback,General,CSV Upload
+1777,The waiting area was dirty and uncomfortable,2026-04-23 21:31:16.123088,Negative,-0.55,Waiting Time,General,CSV Upload
+1776,My medication cost was surprisingly high,2026-04-23 21:31:16.107490,Positive,0.16,Billing,General,CSV Upload
+1775,The receptionist was very helpful and friendly,2026-04-23 21:31:16.091434,Positive,0.2875,Staff Behavior,General,CSV Upload
+1774,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:16.076750,Positive,0.75,Treatment Quality,General,CSV Upload
+1773,Hospital room was spotless and well-maintained,2026-04-23 21:31:16.061825,Neutral,0.0,General Feedback,General,CSV Upload
+1772,The nurses were rude and dismissive,2026-04-23 21:31:16.047206,Negative,-0.3,Staff Behavior,General,CSV Upload
+1771,Billing department made errors in my insurance claim,2026-04-23 21:31:16.029677,Neutral,0.0,Billing,General,CSV Upload
+1770,Had to wait over an hour for my appointment,2026-04-23 21:31:16.014744,Neutral,0.0,Waiting Time,General,CSV Upload
+1769,The doctor was amazing and very thorough,2026-04-23 21:31:15.999153,Positive,0.4,Staff Behavior,General,CSV Upload
+1768,The facility needs better maintenance,2026-04-23 21:31:15.669166,Positive,0.5,General Feedback,General,CSV Upload
+1767,Treatment plan was effective,2026-04-23 21:31:15.654375,Positive,0.6,Treatment Quality,General,CSV Upload
+1766,Appointment scheduling was efficient,2026-04-23 21:31:15.641751,Neutral,0.0,Waiting Time,General,CSV Upload
+1765,The nurse went above and beyond,2026-04-23 21:31:15.629038,Neutral,0.0,Staff Behavior,General,CSV Upload
+1764,Clean and organized facility,2026-04-23 21:31:15.615680,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1763,Doctor spent very little time with me,2026-04-23 21:31:15.601345,Negative,-0.171875,Waiting Time,General,CSV Upload
+1762,The billing process was confusing,2026-04-23 21:31:15.591411,Negative,-0.3,Billing,General,CSV Upload
+1761,Staff was compassionate and caring,2026-04-23 21:31:15.576765,Neutral,0.0,Staff Behavior,General,CSV Upload
+1760,Long wait times for test results,2026-04-23 21:31:15.564627,Neutral,-0.05,Waiting Time,General,CSV Upload
+1759,The procedure was explained clearly,2026-04-23 21:31:15.553057,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1758,Great communication from the medical team,2026-04-23 21:31:15.541415,Positive,0.4,General Feedback,General,CSV Upload
+1757,The waiting area was dirty and uncomfortable,2026-04-23 21:31:15.526075,Negative,-0.55,Waiting Time,General,CSV Upload
+1756,My medication cost was surprisingly high,2026-04-23 21:31:15.496486,Positive,0.16,Billing,General,CSV Upload
+1755,The receptionist was very helpful and friendly,2026-04-23 21:31:15.483223,Positive,0.2875,Staff Behavior,General,CSV Upload
+1754,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:15.468578,Positive,0.75,Treatment Quality,General,CSV Upload
+1753,Hospital room was spotless and well-maintained,2026-04-23 21:31:15.451601,Neutral,0.0,General Feedback,General,CSV Upload
+1752,The nurses were rude and dismissive,2026-04-23 21:31:15.437257,Negative,-0.3,Staff Behavior,General,CSV Upload
+1751,Billing department made errors in my insurance claim,2026-04-23 21:31:15.418233,Neutral,0.0,Billing,General,CSV Upload
+1750,Had to wait over an hour for my appointment,2026-04-23 21:31:15.401753,Neutral,0.0,Waiting Time,General,CSV Upload
+1749,The doctor was amazing and very thorough,2026-04-23 21:31:15.386405,Positive,0.4,Staff Behavior,General,CSV Upload
+1748,The facility needs better maintenance,2026-04-23 21:31:15.062097,Positive,0.5,General Feedback,General,CSV Upload
+1747,Treatment plan was effective,2026-04-23 21:31:15.049300,Positive,0.6,Treatment Quality,General,CSV Upload
+1746,Appointment scheduling was efficient,2026-04-23 21:31:15.038711,Neutral,0.0,Waiting Time,General,CSV Upload
+1745,The nurse went above and beyond,2026-04-23 21:31:15.026866,Neutral,0.0,Staff Behavior,General,CSV Upload
+1744,Clean and organized facility,2026-04-23 21:31:15.018410,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1743,Doctor spent very little time with me,2026-04-23 21:31:15.007468,Negative,-0.171875,Waiting Time,General,CSV Upload
+1742,The billing process was confusing,2026-04-23 21:31:14.994186,Negative,-0.3,Billing,General,CSV Upload
+1741,Staff was compassionate and caring,2026-04-23 21:31:14.983623,Neutral,0.0,Staff Behavior,General,CSV Upload
+1740,Long wait times for test results,2026-04-23 21:31:14.975330,Neutral,-0.05,Waiting Time,General,CSV Upload
+1739,The procedure was explained clearly,2026-04-23 21:31:14.962502,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1738,Great communication from the medical team,2026-04-23 21:31:14.949227,Positive,0.4,General Feedback,General,CSV Upload
+1737,The waiting area was dirty and uncomfortable,2026-04-23 21:31:14.934127,Negative,-0.55,Waiting Time,General,CSV Upload
+1736,My medication cost was surprisingly high,2026-04-23 21:31:14.917314,Positive,0.16,Billing,General,CSV Upload
+1735,The receptionist was very helpful and friendly,2026-04-23 21:31:14.902271,Positive,0.2875,Staff Behavior,General,CSV Upload
+1734,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:14.891543,Positive,0.75,Treatment Quality,General,CSV Upload
+1733,Hospital room was spotless and well-maintained,2026-04-23 21:31:14.877176,Neutral,0.0,General Feedback,General,CSV Upload
+1732,The nurses were rude and dismissive,2026-04-23 21:31:14.861856,Negative,-0.3,Staff Behavior,General,CSV Upload
+1731,Billing department made errors in my insurance claim,2026-04-23 21:31:14.846562,Neutral,0.0,Billing,General,CSV Upload
+1730,Had to wait over an hour for my appointment,2026-04-23 21:31:14.830464,Neutral,0.0,Waiting Time,General,CSV Upload
+1729,The doctor was amazing and very thorough,2026-04-23 21:31:14.813776,Positive,0.4,Staff Behavior,General,CSV Upload
+1728,The facility needs better maintenance,2026-04-23 21:31:14.541567,Positive,0.5,General Feedback,General,CSV Upload
+1727,Treatment plan was effective,2026-04-23 21:31:14.532313,Positive,0.6,Treatment Quality,General,CSV Upload
+1726,Appointment scheduling was efficient,2026-04-23 21:31:14.523730,Neutral,0.0,Waiting Time,General,CSV Upload
+1725,The nurse went above and beyond,2026-04-23 21:31:14.515059,Neutral,0.0,Staff Behavior,General,CSV Upload
+1724,Clean and organized facility,2026-04-23 21:31:14.507025,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1723,Doctor spent very little time with me,2026-04-23 21:31:14.498411,Negative,-0.171875,Waiting Time,General,CSV Upload
+1722,The billing process was confusing,2026-04-23 21:31:14.487785,Negative,-0.3,Billing,General,CSV Upload
+1721,Staff was compassionate and caring,2026-04-23 21:31:14.475341,Neutral,0.0,Staff Behavior,General,CSV Upload
+1720,Long wait times for test results,2026-04-23 21:31:14.453232,Neutral,-0.05,Waiting Time,General,CSV Upload
+1719,The procedure was explained clearly,2026-04-23 21:31:14.441351,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1718,Great communication from the medical team,2026-04-23 21:31:14.429289,Positive,0.4,General Feedback,General,CSV Upload
+1717,The waiting area was dirty and uncomfortable,2026-04-23 21:31:14.417939,Negative,-0.55,Waiting Time,General,CSV Upload
+1716,My medication cost was surprisingly high,2026-04-23 21:31:14.401914,Positive,0.16,Billing,General,CSV Upload
+1715,The receptionist was very helpful and friendly,2026-04-23 21:31:14.386648,Positive,0.2875,Staff Behavior,General,CSV Upload
+1714,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:14.377135,Positive,0.75,Treatment Quality,General,CSV Upload
+1713,Hospital room was spotless and well-maintained,2026-04-23 21:31:14.365054,Neutral,0.0,General Feedback,General,CSV Upload
+1712,The nurses were rude and dismissive,2026-04-23 21:31:14.354295,Negative,-0.3,Staff Behavior,General,CSV Upload
+1711,Billing department made errors in my insurance claim,2026-04-23 21:31:14.344195,Neutral,0.0,Billing,General,CSV Upload
+1710,Had to wait over an hour for my appointment,2026-04-23 21:31:14.330812,Neutral,0.0,Waiting Time,General,CSV Upload
+1709,The doctor was amazing and very thorough,2026-04-23 21:31:14.320784,Positive,0.4,Staff Behavior,General,CSV Upload
+1708,The facility needs better maintenance,2026-04-23 21:31:14.054613,Positive,0.5,General Feedback,General,CSV Upload
+1707,Treatment plan was effective,2026-04-23 21:31:14.045143,Positive,0.6,Treatment Quality,General,CSV Upload
+1706,Appointment scheduling was efficient,2026-04-23 21:31:14.034874,Neutral,0.0,Waiting Time,General,CSV Upload
+1705,The nurse went above and beyond,2026-04-23 21:31:14.026024,Neutral,0.0,Staff Behavior,General,CSV Upload
+1704,Clean and organized facility,2026-04-23 21:31:14.014720,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1703,Doctor spent very little time with me,2026-04-23 21:31:14.006991,Negative,-0.171875,Waiting Time,General,CSV Upload
+1702,The billing process was confusing,2026-04-23 21:31:13.997259,Negative,-0.3,Billing,General,CSV Upload
+1701,Staff was compassionate and caring,2026-04-23 21:31:13.986509,Neutral,0.0,Staff Behavior,General,CSV Upload
+1700,Long wait times for test results,2026-04-23 21:31:13.975363,Neutral,-0.05,Waiting Time,General,CSV Upload
+1699,The procedure was explained clearly,2026-04-23 21:31:13.964830,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1698,Great communication from the medical team,2026-04-23 21:31:13.956477,Positive,0.4,General Feedback,General,CSV Upload
+1697,The waiting area was dirty and uncomfortable,2026-04-23 21:31:13.946949,Negative,-0.55,Waiting Time,General,CSV Upload
+1696,My medication cost was surprisingly high,2026-04-23 21:31:13.933923,Positive,0.16,Billing,General,CSV Upload
+1695,The receptionist was very helpful and friendly,2026-04-23 21:31:13.909560,Positive,0.2875,Staff Behavior,General,CSV Upload
+1694,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:13.899028,Positive,0.75,Treatment Quality,General,CSV Upload
+1693,Hospital room was spotless and well-maintained,2026-04-23 21:31:13.886356,Neutral,0.0,General Feedback,General,CSV Upload
+1692,The nurses were rude and dismissive,2026-04-23 21:31:13.877475,Negative,-0.3,Staff Behavior,General,CSV Upload
+1691,Billing department made errors in my insurance claim,2026-04-23 21:31:13.868179,Neutral,0.0,Billing,General,CSV Upload
+1690,Had to wait over an hour for my appointment,2026-04-23 21:31:13.857526,Neutral,0.0,Waiting Time,General,CSV Upload
+1689,The doctor was amazing and very thorough,2026-04-23 21:31:13.848189,Positive,0.4,Staff Behavior,General,CSV Upload
+1688,The facility needs better maintenance,2026-04-23 21:31:13.637825,Positive,0.5,General Feedback,General,CSV Upload
+1687,Treatment plan was effective,2026-04-23 21:31:13.629261,Positive,0.6,Treatment Quality,General,CSV Upload
+1686,Appointment scheduling was efficient,2026-04-23 21:31:13.620407,Neutral,0.0,Waiting Time,General,CSV Upload
+1685,The nurse went above and beyond,2026-04-23 21:31:13.610113,Neutral,0.0,Staff Behavior,General,CSV Upload
+1684,Clean and organized facility,2026-04-23 21:31:13.601576,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1683,Doctor spent very little time with me,2026-04-23 21:31:13.591489,Negative,-0.171875,Waiting Time,General,CSV Upload
+1682,The billing process was confusing,2026-04-23 21:31:13.579293,Negative,-0.3,Billing,General,CSV Upload
+1681,Staff was compassionate and caring,2026-04-23 21:31:13.569680,Neutral,0.0,Staff Behavior,General,CSV Upload
+1680,Long wait times for test results,2026-04-23 21:31:13.561563,Neutral,-0.05,Waiting Time,General,CSV Upload
+1679,The procedure was explained clearly,2026-04-23 21:31:13.547475,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1678,Great communication from the medical team,2026-04-23 21:31:13.538362,Positive,0.4,General Feedback,General,CSV Upload
+1677,The waiting area was dirty and uncomfortable,2026-04-23 21:31:13.528895,Negative,-0.55,Waiting Time,General,CSV Upload
+1676,My medication cost was surprisingly high,2026-04-23 21:31:13.518215,Positive,0.16,Billing,General,CSV Upload
+1675,The receptionist was very helpful and friendly,2026-04-23 21:31:13.507183,Positive,0.2875,Staff Behavior,General,CSV Upload
+1674,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:13.495632,Positive,0.75,Treatment Quality,General,CSV Upload
+1673,Hospital room was spotless and well-maintained,2026-04-23 21:31:13.484059,Neutral,0.0,General Feedback,General,CSV Upload
+1672,The nurses were rude and dismissive,2026-04-23 21:31:13.474367,Negative,-0.3,Staff Behavior,General,CSV Upload
+1671,Billing department made errors in my insurance claim,2026-04-23 21:31:13.462400,Neutral,0.0,Billing,General,CSV Upload
+1670,Had to wait over an hour for my appointment,2026-04-23 21:31:13.447134,Neutral,0.0,Waiting Time,General,CSV Upload
+1669,The doctor was amazing and very thorough,2026-04-23 21:31:13.436235,Positive,0.4,Staff Behavior,General,CSV Upload
+1668,The facility needs better maintenance,2026-04-23 21:31:12.866273,Positive,0.5,General Feedback,General,CSV Upload
+1667,Treatment plan was effective,2026-04-23 21:31:12.852317,Positive,0.6,Treatment Quality,General,CSV Upload
+1666,Appointment scheduling was efficient,2026-04-23 21:31:12.841666,Neutral,0.0,Waiting Time,General,CSV Upload
+1665,The nurse went above and beyond,2026-04-23 21:31:12.829409,Neutral,0.0,Staff Behavior,General,CSV Upload
+1664,Clean and organized facility,2026-04-23 21:31:12.818500,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1663,Doctor spent very little time with me,2026-04-23 21:31:12.809651,Negative,-0.171875,Waiting Time,General,CSV Upload
+1662,The billing process was confusing,2026-04-23 21:31:12.797521,Negative,-0.3,Billing,General,CSV Upload
+1661,Staff was compassionate and caring,2026-04-23 21:31:12.786155,Neutral,0.0,Staff Behavior,General,CSV Upload
+1660,Long wait times for test results,2026-04-23 21:31:12.777220,Neutral,-0.05,Waiting Time,General,CSV Upload
+1659,The procedure was explained clearly,2026-04-23 21:31:12.765821,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1658,Great communication from the medical team,2026-04-23 21:31:12.756533,Positive,0.4,General Feedback,General,CSV Upload
+1657,The waiting area was dirty and uncomfortable,2026-04-23 21:31:12.745565,Negative,-0.55,Waiting Time,General,CSV Upload
+1656,My medication cost was surprisingly high,2026-04-23 21:31:12.733939,Positive,0.16,Billing,General,CSV Upload
+1655,The receptionist was very helpful and friendly,2026-04-23 21:31:12.721188,Positive,0.2875,Staff Behavior,General,CSV Upload
+1654,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:12.711177,Positive,0.75,Treatment Quality,General,CSV Upload
+1653,Hospital room was spotless and well-maintained,2026-04-23 21:31:12.701283,Neutral,0.0,General Feedback,General,CSV Upload
+1652,The nurses were rude and dismissive,2026-04-23 21:31:12.691631,Negative,-0.3,Staff Behavior,General,CSV Upload
+1651,Billing department made errors in my insurance claim,2026-04-23 21:31:12.679309,Neutral,0.0,Billing,General,CSV Upload
+1650,Had to wait over an hour for my appointment,2026-04-23 21:31:12.668845,Neutral,0.0,Waiting Time,General,CSV Upload
+1649,The doctor was amazing and very thorough,2026-04-23 21:31:12.657423,Positive,0.4,Staff Behavior,General,CSV Upload
+1648,The facility needs better maintenance,2026-04-23 21:31:12.384967,Positive,0.5,General Feedback,General,CSV Upload
+1647,Treatment plan was effective,2026-04-23 21:31:12.373513,Positive,0.6,Treatment Quality,General,CSV Upload
+1646,Appointment scheduling was efficient,2026-04-23 21:31:12.361463,Neutral,0.0,Waiting Time,General,CSV Upload
+1645,The nurse went above and beyond,2026-04-23 21:31:12.347590,Neutral,0.0,Staff Behavior,General,CSV Upload
+1644,Clean and organized facility,2026-04-23 21:31:12.334001,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1643,Doctor spent very little time with me,2026-04-23 21:31:12.320893,Negative,-0.171875,Waiting Time,General,CSV Upload
+1642,The billing process was confusing,2026-04-23 21:31:12.310446,Negative,-0.3,Billing,General,CSV Upload
+1641,Staff was compassionate and caring,2026-04-23 21:31:12.298905,Neutral,0.0,Staff Behavior,General,CSV Upload
+1640,Long wait times for test results,2026-04-23 21:31:12.287662,Neutral,-0.05,Waiting Time,General,CSV Upload
+1639,The procedure was explained clearly,2026-04-23 21:31:12.276872,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1638,Great communication from the medical team,2026-04-23 21:31:12.265042,Positive,0.4,General Feedback,General,CSV Upload
+1637,The waiting area was dirty and uncomfortable,2026-04-23 21:31:12.256246,Negative,-0.55,Waiting Time,General,CSV Upload
+1636,My medication cost was surprisingly high,2026-04-23 21:31:12.246867,Positive,0.16,Billing,General,CSV Upload
+1635,The receptionist was very helpful and friendly,2026-04-23 21:31:12.235258,Positive,0.2875,Staff Behavior,General,CSV Upload
+1634,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:12.221164,Positive,0.75,Treatment Quality,General,CSV Upload
+1633,Hospital room was spotless and well-maintained,2026-04-23 21:31:12.211883,Neutral,0.0,General Feedback,General,CSV Upload
+1632,The nurses were rude and dismissive,2026-04-23 21:31:12.202857,Negative,-0.3,Staff Behavior,General,CSV Upload
+1631,Billing department made errors in my insurance claim,2026-04-23 21:31:12.191050,Neutral,0.0,Billing,General,CSV Upload
+1630,Had to wait over an hour for my appointment,2026-04-23 21:31:12.179230,Neutral,0.0,Waiting Time,General,CSV Upload
+1629,The doctor was amazing and very thorough,2026-04-23 21:31:12.168000,Positive,0.4,Staff Behavior,General,CSV Upload
+1628,The facility needs better maintenance,2026-04-23 21:31:11.902110,Positive,0.5,General Feedback,General,CSV Upload
+1627,Treatment plan was effective,2026-04-23 21:31:11.888315,Positive,0.6,Treatment Quality,General,CSV Upload
+1626,Appointment scheduling was efficient,2026-04-23 21:31:11.875361,Neutral,0.0,Waiting Time,General,CSV Upload
+1625,The nurse went above and beyond,2026-04-23 21:31:11.862630,Neutral,0.0,Staff Behavior,General,CSV Upload
+1624,Clean and organized facility,2026-04-23 21:31:11.850186,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1623,Doctor spent very little time with me,2026-04-23 21:31:11.836459,Negative,-0.171875,Waiting Time,General,CSV Upload
+1622,The billing process was confusing,2026-04-23 21:31:11.824945,Negative,-0.3,Billing,General,CSV Upload
+1621,Staff was compassionate and caring,2026-04-23 21:31:11.810227,Neutral,0.0,Staff Behavior,General,CSV Upload
+1620,Long wait times for test results,2026-04-23 21:31:11.794064,Neutral,-0.05,Waiting Time,General,CSV Upload
+1619,The procedure was explained clearly,2026-04-23 21:31:11.784435,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1618,Great communication from the medical team,2026-04-23 21:31:11.775772,Positive,0.4,General Feedback,General,CSV Upload
+1617,The waiting area was dirty and uncomfortable,2026-04-23 21:31:11.761777,Negative,-0.55,Waiting Time,General,CSV Upload
+1616,My medication cost was surprisingly high,2026-04-23 21:31:11.751631,Positive,0.16,Billing,General,CSV Upload
+1615,The receptionist was very helpful and friendly,2026-04-23 21:31:11.744066,Positive,0.2875,Staff Behavior,General,CSV Upload
+1614,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:11.732510,Positive,0.75,Treatment Quality,General,CSV Upload
+1613,Hospital room was spotless and well-maintained,2026-04-23 21:31:11.720016,Neutral,0.0,General Feedback,General,CSV Upload
+1612,The nurses were rude and dismissive,2026-04-23 21:31:11.710133,Negative,-0.3,Staff Behavior,General,CSV Upload
+1611,Billing department made errors in my insurance claim,2026-04-23 21:31:11.699918,Neutral,0.0,Billing,General,CSV Upload
+1610,Had to wait over an hour for my appointment,2026-04-23 21:31:11.689905,Neutral,0.0,Waiting Time,General,CSV Upload
+1609,The doctor was amazing and very thorough,2026-04-23 21:31:11.675877,Positive,0.4,Staff Behavior,General,CSV Upload
+1608,The facility needs better maintenance,2026-04-23 21:31:11.415141,Positive,0.5,General Feedback,General,CSV Upload
+1607,Treatment plan was effective,2026-04-23 21:31:11.401704,Positive,0.6,Treatment Quality,General,CSV Upload
+1606,Appointment scheduling was efficient,2026-04-23 21:31:11.388946,Neutral,0.0,Waiting Time,General,CSV Upload
+1605,The nurse went above and beyond,2026-04-23 21:31:11.377412,Neutral,0.0,Staff Behavior,General,CSV Upload
+1604,Clean and organized facility,2026-04-23 21:31:11.361988,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1603,Doctor spent very little time with me,2026-04-23 21:31:11.351473,Negative,-0.171875,Waiting Time,General,CSV Upload
+1602,The billing process was confusing,2026-04-23 21:31:11.338795,Negative,-0.3,Billing,General,CSV Upload
+1601,Staff was compassionate and caring,2026-04-23 21:31:11.326955,Neutral,0.0,Staff Behavior,General,CSV Upload
+1600,Long wait times for test results,2026-04-23 21:31:11.314923,Neutral,-0.05,Waiting Time,General,CSV Upload
+1599,The procedure was explained clearly,2026-04-23 21:31:11.299097,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1598,Great communication from the medical team,2026-04-23 21:31:11.288614,Positive,0.4,General Feedback,General,CSV Upload
+1597,The waiting area was dirty and uncomfortable,2026-04-23 21:31:11.277137,Negative,-0.55,Waiting Time,General,CSV Upload
+1596,My medication cost was surprisingly high,2026-04-23 21:31:11.268358,Positive,0.16,Billing,General,CSV Upload
+1595,The receptionist was very helpful and friendly,2026-04-23 21:31:11.256889,Positive,0.2875,Staff Behavior,General,CSV Upload
+1594,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:11.243889,Positive,0.75,Treatment Quality,General,CSV Upload
+1593,Hospital room was spotless and well-maintained,2026-04-23 21:31:11.229060,Neutral,0.0,General Feedback,General,CSV Upload
+1592,The nurses were rude and dismissive,2026-04-23 21:31:11.220214,Negative,-0.3,Staff Behavior,General,CSV Upload
+1591,Billing department made errors in my insurance claim,2026-04-23 21:31:11.210435,Neutral,0.0,Billing,General,CSV Upload
+1590,Had to wait over an hour for my appointment,2026-04-23 21:31:11.197147,Neutral,0.0,Waiting Time,General,CSV Upload
+1589,The doctor was amazing and very thorough,2026-04-23 21:31:11.183945,Positive,0.4,Staff Behavior,General,CSV Upload
+1588,The facility needs better maintenance,2026-04-23 21:31:10.900012,Positive,0.5,General Feedback,General,CSV Upload
+1587,Treatment plan was effective,2026-04-23 21:31:10.886486,Positive,0.6,Treatment Quality,General,CSV Upload
+1586,Appointment scheduling was efficient,2026-04-23 21:31:10.875411,Neutral,0.0,Waiting Time,General,CSV Upload
+1585,The nurse went above and beyond,2026-04-23 21:31:10.862308,Neutral,0.0,Staff Behavior,General,CSV Upload
+1584,Clean and organized facility,2026-04-23 21:31:10.851667,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1583,Doctor spent very little time with me,2026-04-23 21:31:10.837279,Negative,-0.171875,Waiting Time,General,CSV Upload
+1582,The billing process was confusing,2026-04-23 21:31:10.823726,Negative,-0.3,Billing,General,CSV Upload
+1581,Staff was compassionate and caring,2026-04-23 21:31:10.811994,Neutral,0.0,Staff Behavior,General,CSV Upload
+1580,Long wait times for test results,2026-04-23 21:31:10.797031,Neutral,-0.05,Waiting Time,General,CSV Upload
+1579,The procedure was explained clearly,2026-04-23 21:31:10.783109,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1578,Great communication from the medical team,2026-04-23 21:31:10.771329,Positive,0.4,General Feedback,General,CSV Upload
+1577,The waiting area was dirty and uncomfortable,2026-04-23 21:31:10.762031,Negative,-0.55,Waiting Time,General,CSV Upload
+1576,My medication cost was surprisingly high,2026-04-23 21:31:10.751318,Positive,0.16,Billing,General,CSV Upload
+1575,The receptionist was very helpful and friendly,2026-04-23 21:31:10.741537,Positive,0.2875,Staff Behavior,General,CSV Upload
+1574,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:10.729372,Positive,0.75,Treatment Quality,General,CSV Upload
+1573,Hospital room was spotless and well-maintained,2026-04-23 21:31:10.717102,Neutral,0.0,General Feedback,General,CSV Upload
+1572,The nurses were rude and dismissive,2026-04-23 21:31:10.707074,Negative,-0.3,Staff Behavior,General,CSV Upload
+1571,Billing department made errors in my insurance claim,2026-04-23 21:31:10.696626,Neutral,0.0,Billing,General,CSV Upload
+1570,Had to wait over an hour for my appointment,2026-04-23 21:31:10.684043,Neutral,0.0,Waiting Time,General,CSV Upload
+1569,The doctor was amazing and very thorough,2026-04-23 21:31:10.671848,Positive,0.4,Staff Behavior,General,CSV Upload
+1568,The facility needs better maintenance,2026-04-23 21:31:10.387177,Positive,0.5,General Feedback,General,CSV Upload
+1567,Treatment plan was effective,2026-04-23 21:31:10.376991,Positive,0.6,Treatment Quality,General,CSV Upload
+1566,Appointment scheduling was efficient,2026-04-23 21:31:10.363641,Neutral,0.0,Waiting Time,General,CSV Upload
+1565,The nurse went above and beyond,2026-04-23 21:31:10.351519,Neutral,0.0,Staff Behavior,General,CSV Upload
+1564,Clean and organized facility,2026-04-23 21:31:10.339316,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1563,Doctor spent very little time with me,2026-04-23 21:31:10.326716,Negative,-0.171875,Waiting Time,General,CSV Upload
+1562,The billing process was confusing,2026-04-23 21:31:10.311962,Negative,-0.3,Billing,General,CSV Upload
+1561,Staff was compassionate and caring,2026-04-23 21:31:10.297473,Neutral,0.0,Staff Behavior,General,CSV Upload
+1560,Long wait times for test results,2026-04-23 21:31:10.282390,Neutral,-0.05,Waiting Time,General,CSV Upload
+1559,The procedure was explained clearly,2026-04-23 21:31:10.268201,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1558,Great communication from the medical team,2026-04-23 21:31:10.258024,Positive,0.4,General Feedback,General,CSV Upload
+1557,The waiting area was dirty and uncomfortable,2026-04-23 21:31:10.247534,Negative,-0.55,Waiting Time,General,CSV Upload
+1556,My medication cost was surprisingly high,2026-04-23 21:31:10.236088,Positive,0.16,Billing,General,CSV Upload
+1555,The receptionist was very helpful and friendly,2026-04-23 21:31:10.226739,Positive,0.2875,Staff Behavior,General,CSV Upload
+1554,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:10.214223,Positive,0.75,Treatment Quality,General,CSV Upload
+1553,Hospital room was spotless and well-maintained,2026-04-23 21:31:10.202049,Neutral,0.0,General Feedback,General,CSV Upload
+1552,The nurses were rude and dismissive,2026-04-23 21:31:10.194032,Negative,-0.3,Staff Behavior,General,CSV Upload
+1551,Billing department made errors in my insurance claim,2026-04-23 21:31:10.180479,Neutral,0.0,Billing,General,CSV Upload
+1550,Had to wait over an hour for my appointment,2026-04-23 21:31:10.168825,Neutral,0.0,Waiting Time,General,CSV Upload
+1549,The doctor was amazing and very thorough,2026-04-23 21:31:10.155647,Positive,0.4,Staff Behavior,General,CSV Upload
+1548,The facility needs better maintenance,2026-04-23 21:31:09.879627,Positive,0.5,General Feedback,General,CSV Upload
+1547,Treatment plan was effective,2026-04-23 21:31:09.864981,Positive,0.6,Treatment Quality,General,CSV Upload
+1546,Appointment scheduling was efficient,2026-04-23 21:31:09.854608,Neutral,0.0,Waiting Time,General,CSV Upload
+1545,The nurse went above and beyond,2026-04-23 21:31:09.841623,Neutral,0.0,Staff Behavior,General,CSV Upload
+1544,Clean and organized facility,2026-04-23 21:31:09.829481,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1543,Doctor spent very little time with me,2026-04-23 21:31:09.816962,Negative,-0.171875,Waiting Time,General,CSV Upload
+1542,The billing process was confusing,2026-04-23 21:31:09.804480,Negative,-0.3,Billing,General,CSV Upload
+1541,Staff was compassionate and caring,2026-04-23 21:31:09.791460,Neutral,0.0,Staff Behavior,General,CSV Upload
+1540,Long wait times for test results,2026-04-23 21:31:09.776783,Neutral,-0.05,Waiting Time,General,CSV Upload
+1539,The procedure was explained clearly,2026-04-23 21:31:09.766834,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1538,Great communication from the medical team,2026-04-23 21:31:09.756144,Positive,0.4,General Feedback,General,CSV Upload
+1537,The waiting area was dirty and uncomfortable,2026-04-23 21:31:09.745725,Negative,-0.55,Waiting Time,General,CSV Upload
+1536,My medication cost was surprisingly high,2026-04-23 21:31:09.733311,Positive,0.16,Billing,General,CSV Upload
+1535,The receptionist was very helpful and friendly,2026-04-23 21:31:09.721261,Positive,0.2875,Staff Behavior,General,CSV Upload
+1534,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:09.706088,Positive,0.75,Treatment Quality,General,CSV Upload
+1533,Hospital room was spotless and well-maintained,2026-04-23 21:31:09.693904,Neutral,0.0,General Feedback,General,CSV Upload
+1532,The nurses were rude and dismissive,2026-04-23 21:31:09.680420,Negative,-0.3,Staff Behavior,General,CSV Upload
+1531,Billing department made errors in my insurance claim,2026-04-23 21:31:09.668236,Neutral,0.0,Billing,General,CSV Upload
+1530,Had to wait over an hour for my appointment,2026-04-23 21:31:09.654188,Neutral,0.0,Waiting Time,General,CSV Upload
+1529,The doctor was amazing and very thorough,2026-04-23 21:31:09.636326,Positive,0.4,Staff Behavior,General,CSV Upload
+1528,The facility needs better maintenance,2026-04-23 21:31:09.340025,Positive,0.5,General Feedback,General,CSV Upload
+1527,Treatment plan was effective,2026-04-23 21:31:09.326866,Positive,0.6,Treatment Quality,General,CSV Upload
+1526,Appointment scheduling was efficient,2026-04-23 21:31:09.316831,Neutral,0.0,Waiting Time,General,CSV Upload
+1525,The nurse went above and beyond,2026-04-23 21:31:09.304902,Neutral,0.0,Staff Behavior,General,CSV Upload
+1524,Clean and organized facility,2026-04-23 21:31:09.292434,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1523,Doctor spent very little time with me,2026-04-23 21:31:09.278952,Negative,-0.171875,Waiting Time,General,CSV Upload
+1522,The billing process was confusing,2026-04-23 21:31:09.268163,Negative,-0.3,Billing,General,CSV Upload
+1521,Staff was compassionate and caring,2026-04-23 21:31:09.257566,Neutral,0.0,Staff Behavior,General,CSV Upload
+1520,Long wait times for test results,2026-04-23 21:31:09.245806,Neutral,-0.05,Waiting Time,General,CSV Upload
+1519,The procedure was explained clearly,2026-04-23 21:31:09.234223,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1518,Great communication from the medical team,2026-04-23 21:31:09.223930,Positive,0.4,General Feedback,General,CSV Upload
+1517,The waiting area was dirty and uncomfortable,2026-04-23 21:31:09.212977,Negative,-0.55,Waiting Time,General,CSV Upload
+1516,My medication cost was surprisingly high,2026-04-23 21:31:09.198776,Positive,0.16,Billing,General,CSV Upload
+1515,The receptionist was very helpful and friendly,2026-04-23 21:31:09.183818,Positive,0.2875,Staff Behavior,General,CSV Upload
+1514,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:09.168096,Positive,0.75,Treatment Quality,General,CSV Upload
+1513,Hospital room was spotless and well-maintained,2026-04-23 21:31:09.160118,Neutral,0.0,General Feedback,General,CSV Upload
+1512,The nurses were rude and dismissive,2026-04-23 21:31:09.149986,Negative,-0.3,Staff Behavior,General,CSV Upload
+1511,Billing department made errors in my insurance claim,2026-04-23 21:31:09.138765,Neutral,0.0,Billing,General,CSV Upload
+1510,Had to wait over an hour for my appointment,2026-04-23 21:31:09.126635,Neutral,0.0,Waiting Time,General,CSV Upload
+1509,The doctor was amazing and very thorough,2026-04-23 21:31:09.115347,Positive,0.4,Staff Behavior,General,CSV Upload
+1508,The facility needs better maintenance,2026-04-23 21:31:08.531514,Positive,0.5,General Feedback,General,CSV Upload
+1507,Treatment plan was effective,2026-04-23 21:31:08.514893,Positive,0.6,Treatment Quality,General,CSV Upload
+1506,Appointment scheduling was efficient,2026-04-23 21:31:08.500097,Neutral,0.0,Waiting Time,General,CSV Upload
+1505,The nurse went above and beyond,2026-04-23 21:31:08.483827,Neutral,0.0,Staff Behavior,General,CSV Upload
+1504,Clean and organized facility,2026-04-23 21:31:08.467619,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1503,Doctor spent very little time with me,2026-04-23 21:31:08.451844,Negative,-0.171875,Waiting Time,General,CSV Upload
+1502,The billing process was confusing,2026-04-23 21:31:08.433111,Negative,-0.3,Billing,General,CSV Upload
+1501,Staff was compassionate and caring,2026-04-23 21:31:08.417349,Neutral,0.0,Staff Behavior,General,CSV Upload
+1500,Long wait times for test results,2026-04-23 21:31:08.400082,Neutral,-0.05,Waiting Time,General,CSV Upload
+1499,The procedure was explained clearly,2026-04-23 21:31:08.317008,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1498,Great communication from the medical team,2026-04-23 21:31:08.304120,Positive,0.4,General Feedback,General,CSV Upload
+1497,The waiting area was dirty and uncomfortable,2026-04-23 21:31:08.294287,Negative,-0.55,Waiting Time,General,CSV Upload
+1496,My medication cost was surprisingly high,2026-04-23 21:31:08.283050,Positive,0.16,Billing,General,CSV Upload
+1495,The receptionist was very helpful and friendly,2026-04-23 21:31:08.271802,Positive,0.2875,Staff Behavior,General,CSV Upload
+1494,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:08.262155,Positive,0.75,Treatment Quality,General,CSV Upload
+1493,Hospital room was spotless and well-maintained,2026-04-23 21:31:08.246835,Neutral,0.0,General Feedback,General,CSV Upload
+1492,The nurses were rude and dismissive,2026-04-23 21:31:08.236309,Negative,-0.3,Staff Behavior,General,CSV Upload
+1491,Billing department made errors in my insurance claim,2026-04-23 21:31:08.226933,Neutral,0.0,Billing,General,CSV Upload
+1490,Had to wait over an hour for my appointment,2026-04-23 21:31:08.215360,Neutral,0.0,Waiting Time,General,CSV Upload
+1489,The doctor was amazing and very thorough,2026-04-23 21:31:08.201631,Positive,0.4,Staff Behavior,General,CSV Upload
+1488,The facility needs better maintenance,2026-04-23 21:31:07.930460,Positive,0.5,General Feedback,General,CSV Upload
+1487,Treatment plan was effective,2026-04-23 21:31:07.920191,Positive,0.6,Treatment Quality,General,CSV Upload
+1486,Appointment scheduling was efficient,2026-04-23 21:31:07.908291,Neutral,0.0,Waiting Time,General,CSV Upload
+1485,The nurse went above and beyond,2026-04-23 21:31:07.896678,Neutral,0.0,Staff Behavior,General,CSV Upload
+1484,Clean and organized facility,2026-04-23 21:31:07.884076,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1483,Doctor spent very little time with me,2026-04-23 21:31:07.871253,Negative,-0.171875,Waiting Time,General,CSV Upload
+1482,The billing process was confusing,2026-04-23 21:31:07.856919,Negative,-0.3,Billing,General,CSV Upload
+1481,Staff was compassionate and caring,2026-04-23 21:31:07.844109,Neutral,0.0,Staff Behavior,General,CSV Upload
+1480,Long wait times for test results,2026-04-23 21:31:07.833830,Neutral,-0.05,Waiting Time,General,CSV Upload
+1479,The procedure was explained clearly,2026-04-23 21:31:07.825245,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1478,Great communication from the medical team,2026-04-23 21:31:07.814988,Positive,0.4,General Feedback,General,CSV Upload
+1477,The waiting area was dirty and uncomfortable,2026-04-23 21:31:07.805826,Negative,-0.55,Waiting Time,General,CSV Upload
+1476,My medication cost was surprisingly high,2026-04-23 21:31:07.796476,Positive,0.16,Billing,General,CSV Upload
+1475,The receptionist was very helpful and friendly,2026-04-23 21:31:07.786113,Positive,0.2875,Staff Behavior,General,CSV Upload
+1474,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:07.773680,Positive,0.75,Treatment Quality,General,CSV Upload
+1473,Hospital room was spotless and well-maintained,2026-04-23 21:31:07.761916,Neutral,0.0,General Feedback,General,CSV Upload
+1472,The nurses were rude and dismissive,2026-04-23 21:31:07.753230,Negative,-0.3,Staff Behavior,General,CSV Upload
+1471,Billing department made errors in my insurance claim,2026-04-23 21:31:07.743927,Neutral,0.0,Billing,General,CSV Upload
+1470,Had to wait over an hour for my appointment,2026-04-23 21:31:07.730787,Neutral,0.0,Waiting Time,General,CSV Upload
+1469,The doctor was amazing and very thorough,2026-04-23 21:31:07.712135,Positive,0.4,Staff Behavior,General,CSV Upload
+1468,The facility needs better maintenance,2026-04-23 21:31:07.446032,Positive,0.5,General Feedback,General,CSV Upload
+1467,Treatment plan was effective,2026-04-23 21:31:07.431138,Positive,0.6,Treatment Quality,General,CSV Upload
+1466,Appointment scheduling was efficient,2026-04-23 21:31:07.419393,Neutral,0.0,Waiting Time,General,CSV Upload
+1465,The nurse went above and beyond,2026-04-23 21:31:07.408103,Neutral,0.0,Staff Behavior,General,CSV Upload
+1464,Clean and organized facility,2026-04-23 21:31:07.394136,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1463,Doctor spent very little time with me,2026-04-23 21:31:07.381369,Negative,-0.171875,Waiting Time,General,CSV Upload
+1462,The billing process was confusing,2026-04-23 21:31:07.368866,Negative,-0.3,Billing,General,CSV Upload
+1461,Staff was compassionate and caring,2026-04-23 21:31:07.354678,Neutral,0.0,Staff Behavior,General,CSV Upload
+1460,Long wait times for test results,2026-04-23 21:31:07.340631,Neutral,-0.05,Waiting Time,General,CSV Upload
+1459,The procedure was explained clearly,2026-04-23 21:31:07.326947,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1458,Great communication from the medical team,2026-04-23 21:31:07.311315,Positive,0.4,General Feedback,General,CSV Upload
+1457,The waiting area was dirty and uncomfortable,2026-04-23 21:31:07.300111,Negative,-0.55,Waiting Time,General,CSV Upload
+1456,My medication cost was surprisingly high,2026-04-23 21:31:07.288801,Positive,0.16,Billing,General,CSV Upload
+1455,The receptionist was very helpful and friendly,2026-04-23 21:31:07.279258,Positive,0.2875,Staff Behavior,General,CSV Upload
+1454,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:07.268211,Positive,0.75,Treatment Quality,General,CSV Upload
+1453,Hospital room was spotless and well-maintained,2026-04-23 21:31:07.257020,Neutral,0.0,General Feedback,General,CSV Upload
+1452,The nurses were rude and dismissive,2026-04-23 21:31:07.245508,Negative,-0.3,Staff Behavior,General,CSV Upload
+1451,Billing department made errors in my insurance claim,2026-04-23 21:31:07.234139,Neutral,0.0,Billing,General,CSV Upload
+1450,Had to wait over an hour for my appointment,2026-04-23 21:31:07.223024,Neutral,0.0,Waiting Time,General,CSV Upload
+1449,The doctor was amazing and very thorough,2026-04-23 21:31:07.212449,Positive,0.4,Staff Behavior,General,CSV Upload
+1448,The facility needs better maintenance,2026-04-23 21:31:06.941782,Positive,0.5,General Feedback,General,CSV Upload
+1447,Treatment plan was effective,2026-04-23 21:31:06.929164,Positive,0.6,Treatment Quality,General,CSV Upload
+1446,Appointment scheduling was efficient,2026-04-23 21:31:06.918096,Neutral,0.0,Waiting Time,General,CSV Upload
+1445,The nurse went above and beyond,2026-04-23 21:31:06.904441,Neutral,0.0,Staff Behavior,General,CSV Upload
+1444,Clean and organized facility,2026-04-23 21:31:06.891478,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1443,Doctor spent very little time with me,2026-04-23 21:31:06.879370,Negative,-0.171875,Waiting Time,General,CSV Upload
+1442,The billing process was confusing,2026-04-23 21:31:06.868327,Negative,-0.3,Billing,General,CSV Upload
+1441,Staff was compassionate and caring,2026-04-23 21:31:06.857049,Neutral,0.0,Staff Behavior,General,CSV Upload
+1440,Long wait times for test results,2026-04-23 21:31:06.843930,Neutral,-0.05,Waiting Time,General,CSV Upload
+1439,The procedure was explained clearly,2026-04-23 21:31:06.835773,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1438,Great communication from the medical team,2026-04-23 21:31:06.823416,Positive,0.4,General Feedback,General,CSV Upload
+1437,The waiting area was dirty and uncomfortable,2026-04-23 21:31:06.812165,Negative,-0.55,Waiting Time,General,CSV Upload
+1436,My medication cost was surprisingly high,2026-04-23 21:31:06.804214,Positive,0.16,Billing,General,CSV Upload
+1435,The receptionist was very helpful and friendly,2026-04-23 21:31:06.793979,Positive,0.2875,Staff Behavior,General,CSV Upload
+1434,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:06.783857,Positive,0.75,Treatment Quality,General,CSV Upload
+1433,Hospital room was spotless and well-maintained,2026-04-23 21:31:06.769771,Neutral,0.0,General Feedback,General,CSV Upload
+1432,The nurses were rude and dismissive,2026-04-23 21:31:06.759668,Negative,-0.3,Staff Behavior,General,CSV Upload
+1431,Billing department made errors in my insurance claim,2026-04-23 21:31:06.749024,Neutral,0.0,Billing,General,CSV Upload
+1430,Had to wait over an hour for my appointment,2026-04-23 21:31:06.738704,Neutral,0.0,Waiting Time,General,CSV Upload
+1429,The doctor was amazing and very thorough,2026-04-23 21:31:06.723692,Positive,0.4,Staff Behavior,General,CSV Upload
+1428,The facility needs better maintenance,2026-04-23 21:31:06.454557,Positive,0.5,General Feedback,General,CSV Upload
+1427,Treatment plan was effective,2026-04-23 21:31:06.442615,Positive,0.6,Treatment Quality,General,CSV Upload
+1426,Appointment scheduling was efficient,2026-04-23 21:31:06.430743,Neutral,0.0,Waiting Time,General,CSV Upload
+1425,The nurse went above and beyond,2026-04-23 21:31:06.417516,Neutral,0.0,Staff Behavior,General,CSV Upload
+1424,Clean and organized facility,2026-04-23 21:31:06.404394,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1423,Doctor spent very little time with me,2026-04-23 21:31:06.393954,Negative,-0.171875,Waiting Time,General,CSV Upload
+1422,The billing process was confusing,2026-04-23 21:31:06.379400,Negative,-0.3,Billing,General,CSV Upload
+1421,Staff was compassionate and caring,2026-04-23 21:31:06.368389,Neutral,0.0,Staff Behavior,General,CSV Upload
+1420,Long wait times for test results,2026-04-23 21:31:06.360199,Neutral,-0.05,Waiting Time,General,CSV Upload
+1419,The procedure was explained clearly,2026-04-23 21:31:06.350014,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1418,Great communication from the medical team,2026-04-23 21:31:06.339638,Positive,0.4,General Feedback,General,CSV Upload
+1417,The waiting area was dirty and uncomfortable,2026-04-23 21:31:06.329275,Negative,-0.55,Waiting Time,General,CSV Upload
+1416,My medication cost was surprisingly high,2026-04-23 21:31:06.320634,Positive,0.16,Billing,General,CSV Upload
+1415,The receptionist was very helpful and friendly,2026-04-23 21:31:06.310622,Positive,0.2875,Staff Behavior,General,CSV Upload
+1414,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:06.298954,Positive,0.75,Treatment Quality,General,CSV Upload
+1413,Hospital room was spotless and well-maintained,2026-04-23 21:31:06.289817,Neutral,0.0,General Feedback,General,CSV Upload
+1412,The nurses were rude and dismissive,2026-04-23 21:31:06.279214,Negative,-0.3,Staff Behavior,General,CSV Upload
+1411,Billing department made errors in my insurance claim,2026-04-23 21:31:06.268380,Neutral,0.0,Billing,General,CSV Upload
+1410,Had to wait over an hour for my appointment,2026-04-23 21:31:06.260146,Neutral,0.0,Waiting Time,General,CSV Upload
+1409,The doctor was amazing and very thorough,2026-04-23 21:31:06.249909,Positive,0.4,Staff Behavior,General,CSV Upload
+1408,The facility needs better maintenance,2026-04-23 21:31:05.979312,Positive,0.5,General Feedback,General,CSV Upload
+1407,Treatment plan was effective,2026-04-23 21:31:05.966870,Positive,0.6,Treatment Quality,General,CSV Upload
+1406,Appointment scheduling was efficient,2026-04-23 21:31:05.955977,Neutral,0.0,Waiting Time,General,CSV Upload
+1405,The nurse went above and beyond,2026-04-23 21:31:05.944307,Neutral,0.0,Staff Behavior,General,CSV Upload
+1404,Clean and organized facility,2026-04-23 21:31:05.929188,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1403,Doctor spent very little time with me,2026-04-23 21:31:05.918284,Negative,-0.171875,Waiting Time,General,CSV Upload
+1402,The billing process was confusing,2026-04-23 21:31:05.903367,Negative,-0.3,Billing,General,CSV Upload
+1401,Staff was compassionate and caring,2026-04-23 21:31:05.891608,Neutral,0.0,Staff Behavior,General,CSV Upload
+1400,Long wait times for test results,2026-04-23 21:31:05.879227,Neutral,-0.05,Waiting Time,General,CSV Upload
+1399,The procedure was explained clearly,2026-04-23 21:31:05.868548,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1398,Great communication from the medical team,2026-04-23 21:31:05.857016,Positive,0.4,General Feedback,General,CSV Upload
+1397,The waiting area was dirty and uncomfortable,2026-04-23 21:31:05.848400,Negative,-0.55,Waiting Time,General,CSV Upload
+1396,My medication cost was surprisingly high,2026-04-23 21:31:05.838863,Positive,0.16,Billing,General,CSV Upload
+1395,The receptionist was very helpful and friendly,2026-04-23 21:31:05.826931,Positive,0.2875,Staff Behavior,General,CSV Upload
+1394,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:05.814739,Positive,0.75,Treatment Quality,General,CSV Upload
+1393,Hospital room was spotless and well-maintained,2026-04-23 21:31:05.804379,Neutral,0.0,General Feedback,General,CSV Upload
+1392,The nurses were rude and dismissive,2026-04-23 21:31:05.795746,Negative,-0.3,Staff Behavior,General,CSV Upload
+1391,Billing department made errors in my insurance claim,2026-04-23 21:31:05.784847,Neutral,0.0,Billing,General,CSV Upload
+1390,Had to wait over an hour for my appointment,2026-04-23 21:31:05.774205,Neutral,0.0,Waiting Time,General,CSV Upload
+1389,The doctor was amazing and very thorough,2026-04-23 21:31:05.757787,Positive,0.4,Staff Behavior,General,CSV Upload
+1388,The facility needs better maintenance,2026-04-23 21:31:05.483064,Positive,0.5,General Feedback,General,CSV Upload
+1387,Treatment plan was effective,2026-04-23 21:31:05.468346,Positive,0.6,Treatment Quality,General,CSV Upload
+1386,Appointment scheduling was efficient,2026-04-23 21:31:05.457919,Neutral,0.0,Waiting Time,General,CSV Upload
+1385,The nurse went above and beyond,2026-04-23 21:31:05.446632,Neutral,0.0,Staff Behavior,General,CSV Upload
+1384,Clean and organized facility,2026-04-23 21:31:05.433596,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1383,Doctor spent very little time with me,2026-04-23 21:31:05.421140,Negative,-0.171875,Waiting Time,General,CSV Upload
+1382,The billing process was confusing,2026-04-23 21:31:05.409521,Negative,-0.3,Billing,General,CSV Upload
+1381,Staff was compassionate and caring,2026-04-23 21:31:05.395588,Neutral,0.0,Staff Behavior,General,CSV Upload
+1380,Long wait times for test results,2026-04-23 21:31:05.378917,Neutral,-0.05,Waiting Time,General,CSV Upload
+1379,The procedure was explained clearly,2026-04-23 21:31:05.368437,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1378,Great communication from the medical team,2026-04-23 21:31:05.357096,Positive,0.4,General Feedback,General,CSV Upload
+1377,The waiting area was dirty and uncomfortable,2026-04-23 21:31:05.343494,Negative,-0.55,Waiting Time,General,CSV Upload
+1376,My medication cost was surprisingly high,2026-04-23 21:31:05.332914,Positive,0.16,Billing,General,CSV Upload
+1375,The receptionist was very helpful and friendly,2026-04-23 21:31:05.320954,Positive,0.2875,Staff Behavior,General,CSV Upload
+1374,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:05.310151,Positive,0.75,Treatment Quality,General,CSV Upload
+1373,Hospital room was spotless and well-maintained,2026-04-23 21:31:05.299219,Neutral,0.0,General Feedback,General,CSV Upload
+1372,The nurses were rude and dismissive,2026-04-23 21:31:05.288677,Negative,-0.3,Staff Behavior,General,CSV Upload
+1371,Billing department made errors in my insurance claim,2026-04-23 21:31:05.276772,Neutral,0.0,Billing,General,CSV Upload
+1370,Had to wait over an hour for my appointment,2026-04-23 21:31:05.268076,Neutral,0.0,Waiting Time,General,CSV Upload
+1369,The doctor was amazing and very thorough,2026-04-23 21:31:05.255948,Positive,0.4,Staff Behavior,General,CSV Upload
+1368,The facility needs better maintenance,2026-04-23 21:31:04.995880,Positive,0.5,General Feedback,General,CSV Upload
+1367,Treatment plan was effective,2026-04-23 21:31:04.981760,Positive,0.6,Treatment Quality,General,CSV Upload
+1366,Appointment scheduling was efficient,2026-04-23 21:31:04.969443,Neutral,0.0,Waiting Time,General,CSV Upload
+1365,The nurse went above and beyond,2026-04-23 21:31:04.957846,Neutral,0.0,Staff Behavior,General,CSV Upload
+1364,Clean and organized facility,2026-04-23 21:31:04.946042,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1363,Doctor spent very little time with me,2026-04-23 21:31:04.931659,Negative,-0.171875,Waiting Time,General,CSV Upload
+1362,The billing process was confusing,2026-04-23 21:31:04.920284,Negative,-0.3,Billing,General,CSV Upload
+1361,Staff was compassionate and caring,2026-04-23 21:31:04.906785,Neutral,0.0,Staff Behavior,General,CSV Upload
+1360,Long wait times for test results,2026-04-23 21:31:04.892288,Neutral,-0.05,Waiting Time,General,CSV Upload
+1359,The procedure was explained clearly,2026-04-23 21:31:04.879387,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1358,Great communication from the medical team,2026-04-23 21:31:04.865320,Positive,0.4,General Feedback,General,CSV Upload
+1357,The waiting area was dirty and uncomfortable,2026-04-23 21:31:04.854344,Negative,-0.55,Waiting Time,General,CSV Upload
+1356,My medication cost was surprisingly high,2026-04-23 21:31:04.844857,Positive,0.16,Billing,General,CSV Upload
+1355,The receptionist was very helpful and friendly,2026-04-23 21:31:04.833919,Positive,0.2875,Staff Behavior,General,CSV Upload
+1354,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:04.823893,Positive,0.75,Treatment Quality,General,CSV Upload
+1353,Hospital room was spotless and well-maintained,2026-04-23 21:31:04.810296,Neutral,0.0,General Feedback,General,CSV Upload
+1352,The nurses were rude and dismissive,2026-04-23 21:31:04.800038,Negative,-0.3,Staff Behavior,General,CSV Upload
+1351,Billing department made errors in my insurance claim,2026-04-23 21:31:04.789075,Neutral,0.0,Billing,General,CSV Upload
+1350,Had to wait over an hour for my appointment,2026-04-23 21:31:04.778028,Neutral,0.0,Waiting Time,General,CSV Upload
+1349,The doctor was amazing and very thorough,2026-04-23 21:31:04.762249,Positive,0.4,Staff Behavior,General,CSV Upload
+1348,The facility needs better maintenance,2026-04-23 21:31:04.497203,Positive,0.5,General Feedback,General,CSV Upload
+1347,Treatment plan was effective,2026-04-23 21:31:04.486303,Positive,0.6,Treatment Quality,General,CSV Upload
+1346,Appointment scheduling was efficient,2026-04-23 21:31:04.473543,Neutral,0.0,Waiting Time,General,CSV Upload
+1345,The nurse went above and beyond,2026-04-23 21:31:04.461963,Neutral,0.0,Staff Behavior,General,CSV Upload
+1344,Clean and organized facility,2026-04-23 21:31:04.448879,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1343,Doctor spent very little time with me,2026-04-23 21:31:04.436210,Negative,-0.171875,Waiting Time,General,CSV Upload
+1342,The billing process was confusing,2026-04-23 21:31:04.421610,Negative,-0.3,Billing,General,CSV Upload
+1341,Staff was compassionate and caring,2026-04-23 21:31:04.410193,Neutral,0.0,Staff Behavior,General,CSV Upload
+1340,Long wait times for test results,2026-04-23 21:31:04.398733,Neutral,-0.05,Waiting Time,General,CSV Upload
+1339,The procedure was explained clearly,2026-04-23 21:31:04.386130,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1338,Great communication from the medical team,2026-04-23 21:31:04.375076,Positive,0.4,General Feedback,General,CSV Upload
+1337,The waiting area was dirty and uncomfortable,2026-04-23 21:31:04.365431,Negative,-0.55,Waiting Time,General,CSV Upload
+1336,My medication cost was surprisingly high,2026-04-23 21:31:04.355022,Positive,0.16,Billing,General,CSV Upload
+1335,The receptionist was very helpful and friendly,2026-04-23 21:31:04.345030,Positive,0.2875,Staff Behavior,General,CSV Upload
+1334,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:04.333939,Positive,0.75,Treatment Quality,General,CSV Upload
+1333,Hospital room was spotless and well-maintained,2026-04-23 21:31:04.325086,Neutral,0.0,General Feedback,General,CSV Upload
+1332,The nurses were rude and dismissive,2026-04-23 21:31:04.314612,Negative,-0.3,Staff Behavior,General,CSV Upload
+1331,Billing department made errors in my insurance claim,2026-04-23 21:31:04.304383,Neutral,0.0,Billing,General,CSV Upload
+1330,Had to wait over an hour for my appointment,2026-04-23 21:31:04.294153,Neutral,0.0,Waiting Time,General,CSV Upload
+1329,The doctor was amazing and very thorough,2026-04-23 21:31:04.282273,Positive,0.4,Staff Behavior,General,CSV Upload
+1328,The facility needs better maintenance,2026-04-23 21:31:04.011872,Positive,0.5,General Feedback,General,CSV Upload
+1327,Treatment plan was effective,2026-04-23 21:31:03.999768,Positive,0.6,Treatment Quality,General,CSV Upload
+1326,Appointment scheduling was efficient,2026-04-23 21:31:03.988680,Neutral,0.0,Waiting Time,General,CSV Upload
+1325,The nurse went above and beyond,2026-04-23 21:31:03.975814,Neutral,0.0,Staff Behavior,General,CSV Upload
+1324,Clean and organized facility,2026-04-23 21:31:03.961736,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1323,Doctor spent very little time with me,2026-04-23 21:31:03.949184,Negative,-0.171875,Waiting Time,General,CSV Upload
+1322,The billing process was confusing,2026-04-23 21:31:03.936247,Negative,-0.3,Billing,General,CSV Upload
+1321,Staff was compassionate and caring,2026-04-23 21:31:03.920944,Neutral,0.0,Staff Behavior,General,CSV Upload
+1320,Long wait times for test results,2026-04-23 21:31:03.908293,Neutral,-0.05,Waiting Time,General,CSV Upload
+1319,The procedure was explained clearly,2026-04-23 21:31:03.897230,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1318,Great communication from the medical team,2026-04-23 21:31:03.888629,Positive,0.4,General Feedback,General,CSV Upload
+1317,The waiting area was dirty and uncomfortable,2026-04-23 21:31:03.878937,Negative,-0.55,Waiting Time,General,CSV Upload
+1316,My medication cost was surprisingly high,2026-04-23 21:31:03.866917,Positive,0.16,Billing,General,CSV Upload
+1315,The receptionist was very helpful and friendly,2026-04-23 21:31:03.851582,Positive,0.2875,Staff Behavior,General,CSV Upload
+1314,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:03.841801,Positive,0.75,Treatment Quality,General,CSV Upload
+1313,Hospital room was spotless and well-maintained,2026-04-23 21:31:03.831774,Neutral,0.0,General Feedback,General,CSV Upload
+1312,The nurses were rude and dismissive,2026-04-23 21:31:03.821623,Negative,-0.3,Staff Behavior,General,CSV Upload
+1311,Billing department made errors in my insurance claim,2026-04-23 21:31:03.812186,Neutral,0.0,Billing,General,CSV Upload
+1310,Had to wait over an hour for my appointment,2026-04-23 21:31:03.801335,Neutral,0.0,Waiting Time,General,CSV Upload
+1309,The doctor was amazing and very thorough,2026-04-23 21:31:03.786130,Positive,0.4,Staff Behavior,General,CSV Upload
+1308,The facility needs better maintenance,2026-04-23 21:31:03.510442,Positive,0.5,General Feedback,General,CSV Upload
+1307,Treatment plan was effective,2026-04-23 21:31:03.497245,Positive,0.6,Treatment Quality,General,CSV Upload
+1306,Appointment scheduling was efficient,2026-04-23 21:31:03.485993,Neutral,0.0,Waiting Time,General,CSV Upload
+1305,The nurse went above and beyond,2026-04-23 21:31:03.473472,Neutral,0.0,Staff Behavior,General,CSV Upload
+1304,Clean and organized facility,2026-04-23 21:31:03.461652,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1303,Doctor spent very little time with me,2026-04-23 21:31:03.447314,Negative,-0.171875,Waiting Time,General,CSV Upload
+1302,The billing process was confusing,2026-04-23 21:31:03.433914,Negative,-0.3,Billing,General,CSV Upload
+1301,Staff was compassionate and caring,2026-04-23 21:31:03.420847,Neutral,0.0,Staff Behavior,General,CSV Upload
+1300,Long wait times for test results,2026-04-23 21:31:03.407608,Neutral,-0.05,Waiting Time,General,CSV Upload
+1299,The procedure was explained clearly,2026-04-23 21:31:03.393833,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1298,Great communication from the medical team,2026-04-23 21:31:03.379065,Positive,0.4,General Feedback,General,CSV Upload
+1297,The waiting area was dirty and uncomfortable,2026-04-23 21:31:03.370979,Negative,-0.55,Waiting Time,General,CSV Upload
+1296,My medication cost was surprisingly high,2026-04-23 21:31:03.361698,Positive,0.16,Billing,General,CSV Upload
+1295,The receptionist was very helpful and friendly,2026-04-23 21:31:03.350137,Positive,0.2875,Staff Behavior,General,CSV Upload
+1294,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:03.339154,Positive,0.75,Treatment Quality,General,CSV Upload
+1293,Hospital room was spotless and well-maintained,2026-04-23 21:31:03.329320,Neutral,0.0,General Feedback,General,CSV Upload
+1292,The nurses were rude and dismissive,2026-04-23 21:31:03.317353,Negative,-0.3,Staff Behavior,General,CSV Upload
+1291,Billing department made errors in my insurance claim,2026-04-23 21:31:03.307597,Neutral,0.0,Billing,General,CSV Upload
+1290,Had to wait over an hour for my appointment,2026-04-23 21:31:03.296738,Neutral,0.0,Waiting Time,General,CSV Upload
+1289,The doctor was amazing and very thorough,2026-04-23 21:31:03.282278,Positive,0.4,Staff Behavior,General,CSV Upload
+1288,The facility needs better maintenance,2026-04-23 21:31:02.983934,Positive,0.5,General Feedback,General,CSV Upload
+1287,Treatment plan was effective,2026-04-23 21:31:02.971211,Positive,0.6,Treatment Quality,General,CSV Upload
+1286,Appointment scheduling was efficient,2026-04-23 21:31:02.957066,Neutral,0.0,Waiting Time,General,CSV Upload
+1285,The nurse went above and beyond,2026-04-23 21:31:02.945574,Neutral,0.0,Staff Behavior,General,CSV Upload
+1284,Clean and organized facility,2026-04-23 21:31:02.930795,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1283,Doctor spent very little time with me,2026-04-23 21:31:02.915341,Negative,-0.171875,Waiting Time,General,CSV Upload
+1282,The billing process was confusing,2026-04-23 21:31:02.901886,Negative,-0.3,Billing,General,CSV Upload
+1281,Staff was compassionate and caring,2026-04-23 21:31:02.891522,Neutral,0.0,Staff Behavior,General,CSV Upload
+1280,Long wait times for test results,2026-04-23 21:31:02.879345,Neutral,-0.05,Waiting Time,General,CSV Upload
+1279,The procedure was explained clearly,2026-04-23 21:31:02.867406,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1278,Great communication from the medical team,2026-04-23 21:31:02.854661,Positive,0.4,General Feedback,General,CSV Upload
+1277,The waiting area was dirty and uncomfortable,2026-04-23 21:31:02.841625,Negative,-0.55,Waiting Time,General,CSV Upload
+1276,My medication cost was surprisingly high,2026-04-23 21:31:02.827753,Positive,0.16,Billing,General,CSV Upload
+1275,The receptionist was very helpful and friendly,2026-04-23 21:31:02.815245,Positive,0.2875,Staff Behavior,General,CSV Upload
+1274,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:02.801748,Positive,0.75,Treatment Quality,General,CSV Upload
+1273,Hospital room was spotless and well-maintained,2026-04-23 21:31:02.778563,Neutral,0.0,General Feedback,General,CSV Upload
+1272,The nurses were rude and dismissive,2026-04-23 21:31:02.764734,Negative,-0.3,Staff Behavior,General,CSV Upload
+1271,Billing department made errors in my insurance claim,2026-04-23 21:31:02.751857,Neutral,0.0,Billing,General,CSV Upload
+1270,Had to wait over an hour for my appointment,2026-04-23 21:31:02.743775,Neutral,0.0,Waiting Time,General,CSV Upload
+1269,The doctor was amazing and very thorough,2026-04-23 21:31:02.670956,Positive,0.4,Staff Behavior,General,CSV Upload
+1268,The facility needs better maintenance,2026-04-23 21:31:02.389081,Positive,0.5,General Feedback,General,CSV Upload
+1267,Treatment plan was effective,2026-04-23 21:31:02.377304,Positive,0.6,Treatment Quality,General,CSV Upload
+1266,Appointment scheduling was efficient,2026-04-23 21:31:02.362036,Neutral,0.0,Waiting Time,General,CSV Upload
+1265,The nurse went above and beyond,2026-04-23 21:31:02.351367,Neutral,0.0,Staff Behavior,General,CSV Upload
+1264,Clean and organized facility,2026-04-23 21:31:02.338934,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1263,Doctor spent very little time with me,2026-04-23 21:31:02.327397,Negative,-0.171875,Waiting Time,General,CSV Upload
+1262,The billing process was confusing,2026-04-23 21:31:02.314838,Negative,-0.3,Billing,General,CSV Upload
+1261,Staff was compassionate and caring,2026-04-23 21:31:02.304893,Neutral,0.0,Staff Behavior,General,CSV Upload
+1260,Long wait times for test results,2026-04-23 21:31:02.293980,Neutral,-0.05,Waiting Time,General,CSV Upload
+1259,The procedure was explained clearly,2026-04-23 21:31:02.284267,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1258,Great communication from the medical team,2026-04-23 21:31:02.273561,Positive,0.4,General Feedback,General,CSV Upload
+1257,The waiting area was dirty and uncomfortable,2026-04-23 21:31:02.262205,Negative,-0.55,Waiting Time,General,CSV Upload
+1256,My medication cost was surprisingly high,2026-04-23 21:31:02.247665,Positive,0.16,Billing,General,CSV Upload
+1255,The receptionist was very helpful and friendly,2026-04-23 21:31:02.230645,Positive,0.2875,Staff Behavior,General,CSV Upload
+1254,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:02.214817,Positive,0.75,Treatment Quality,General,CSV Upload
+1253,Hospital room was spotless and well-maintained,2026-04-23 21:31:02.201295,Neutral,0.0,General Feedback,General,CSV Upload
+1252,The nurses were rude and dismissive,2026-04-23 21:31:02.186407,Negative,-0.3,Staff Behavior,General,CSV Upload
+1251,Billing department made errors in my insurance claim,2026-04-23 21:31:02.171614,Neutral,0.0,Billing,General,CSV Upload
+1250,Had to wait over an hour for my appointment,2026-04-23 21:31:02.157680,Neutral,0.0,Waiting Time,General,CSV Upload
+1249,The doctor was amazing and very thorough,2026-04-23 21:31:02.140426,Positive,0.4,Staff Behavior,General,CSV Upload
+1248,My medication cost was surprisingly high,2026-04-23 21:31:01.880914,Positive,0.16,Billing,General,CSV Upload
+1247,The receptionist was very helpful and friendly,2026-04-23 21:31:01.868171,Positive,0.2875,Staff Behavior,General,CSV Upload
+1246,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:01.851567,Positive,0.75,Treatment Quality,General,CSV Upload
+1245,Hospital room was spotless and well-maintained,2026-04-23 21:31:01.837171,Neutral,0.0,General Feedback,General,CSV Upload
+1244,The nurses were rude and dismissive,2026-04-23 21:31:01.823822,Negative,-0.3,Staff Behavior,General,CSV Upload
+1243,Billing department made errors in my insurance claim,2026-04-23 21:31:01.810084,Neutral,0.0,Billing,General,CSV Upload
+1242,Had to wait over an hour for my appointment,2026-04-23 21:31:01.794125,Neutral,0.0,Waiting Time,General,CSV Upload
+1241,The doctor was amazing and very thorough,2026-04-23 21:31:01.776930,Positive,0.4,Staff Behavior,General,CSV Upload
+1240,The facility needs better maintenance,2026-04-23 21:31:01.494523,Positive,0.5,General Feedback,General,CSV Upload
+1239,Treatment plan was effective,2026-04-23 21:31:01.486349,Positive,0.6,Treatment Quality,General,CSV Upload
+1238,Appointment scheduling was efficient,2026-04-23 21:31:01.476921,Neutral,0.0,Waiting Time,General,CSV Upload
+1237,The nurse went above and beyond,2026-04-23 21:31:01.467534,Neutral,0.0,Staff Behavior,General,CSV Upload
+1236,Clean and organized facility,2026-04-23 21:31:01.460238,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1235,Doctor spent very little time with me,2026-04-23 21:31:01.450434,Negative,-0.171875,Waiting Time,General,CSV Upload
+1234,The billing process was confusing,2026-04-23 21:31:01.442017,Negative,-0.3,Billing,General,CSV Upload
+1233,Staff was compassionate and caring,2026-04-23 21:31:01.433419,Neutral,0.0,Staff Behavior,General,CSV Upload
+1232,Long wait times for test results,2026-04-23 21:31:01.422550,Neutral,-0.05,Waiting Time,General,CSV Upload
+1231,The procedure was explained clearly,2026-04-23 21:31:01.411472,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1230,Great communication from the medical team,2026-04-23 21:31:01.401654,Positive,0.4,General Feedback,General,CSV Upload
+1229,The waiting area was dirty and uncomfortable,2026-04-23 21:31:01.391076,Negative,-0.55,Waiting Time,General,CSV Upload
+1228,My medication cost was surprisingly high,2026-04-23 21:31:01.378859,Positive,0.16,Billing,General,CSV Upload
+1227,The receptionist was very helpful and friendly,2026-04-23 21:31:01.367410,Positive,0.2875,Staff Behavior,General,CSV Upload
+1226,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:01.354489,Positive,0.75,Treatment Quality,General,CSV Upload
+1225,Hospital room was spotless and well-maintained,2026-04-23 21:31:01.345701,Neutral,0.0,General Feedback,General,CSV Upload
+1224,The nurses were rude and dismissive,2026-04-23 21:31:01.329336,Negative,-0.3,Staff Behavior,General,CSV Upload
+1223,Billing department made errors in my insurance claim,2026-04-23 21:31:01.320669,Neutral,0.0,Billing,General,CSV Upload
+1222,Had to wait over an hour for my appointment,2026-04-23 21:31:01.307228,Neutral,0.0,Waiting Time,General,CSV Upload
+1221,The doctor was amazing and very thorough,2026-04-23 21:31:01.295736,Positive,0.4,Staff Behavior,General,CSV Upload
+1220,The facility needs better maintenance,2026-04-23 21:31:01.083947,Positive,0.5,General Feedback,General,CSV Upload
+1219,Treatment plan was effective,2026-04-23 21:31:01.074147,Positive,0.6,Treatment Quality,General,CSV Upload
+1218,Appointment scheduling was efficient,2026-04-23 21:31:01.065034,Neutral,0.0,Waiting Time,General,CSV Upload
+1217,The nurse went above and beyond,2026-04-23 21:31:01.057288,Neutral,0.0,Staff Behavior,General,CSV Upload
+1216,Clean and organized facility,2026-04-23 21:31:01.049776,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1215,Doctor spent very little time with me,2026-04-23 21:31:01.041382,Negative,-0.171875,Waiting Time,General,CSV Upload
+1214,The billing process was confusing,2026-04-23 21:31:01.032994,Negative,-0.3,Billing,General,CSV Upload
+1213,Staff was compassionate and caring,2026-04-23 21:31:01.023836,Neutral,0.0,Staff Behavior,General,CSV Upload
+1212,Long wait times for test results,2026-04-23 21:31:01.014977,Neutral,-0.05,Waiting Time,General,CSV Upload
+1211,The procedure was explained clearly,2026-04-23 21:31:01.005072,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1210,Great communication from the medical team,2026-04-23 21:31:00.994259,Positive,0.4,General Feedback,General,CSV Upload
+1209,The waiting area was dirty and uncomfortable,2026-04-23 21:31:00.983473,Negative,-0.55,Waiting Time,General,CSV Upload
+1208,My medication cost was surprisingly high,2026-04-23 21:31:00.971007,Positive,0.16,Billing,General,CSV Upload
+1207,The receptionist was very helpful and friendly,2026-04-23 21:31:00.959527,Positive,0.2875,Staff Behavior,General,CSV Upload
+1206,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:00.947361,Positive,0.75,Treatment Quality,General,CSV Upload
+1205,Hospital room was spotless and well-maintained,2026-04-23 21:31:00.937241,Neutral,0.0,General Feedback,General,CSV Upload
+1204,The nurses were rude and dismissive,2026-04-23 21:31:00.927260,Negative,-0.3,Staff Behavior,General,CSV Upload
+1203,Billing department made errors in my insurance claim,2026-04-23 21:31:00.918299,Neutral,0.0,Billing,General,CSV Upload
+1202,Had to wait over an hour for my appointment,2026-04-23 21:31:00.907710,Neutral,0.0,Waiting Time,General,CSV Upload
+1201,The doctor was amazing and very thorough,2026-04-23 21:31:00.894057,Positive,0.4,Staff Behavior,General,CSV Upload
+1200,The facility needs better maintenance,2026-04-23 21:31:00.629224,Positive,0.5,General Feedback,General,CSV Upload
+1199,Treatment plan was effective,2026-04-23 21:31:00.617243,Positive,0.6,Treatment Quality,General,CSV Upload
+1198,Appointment scheduling was efficient,2026-04-23 21:31:00.604331,Neutral,0.0,Waiting Time,General,CSV Upload
+1197,The nurse went above and beyond,2026-04-23 21:31:00.592554,Neutral,0.0,Staff Behavior,General,CSV Upload
+1196,Clean and organized facility,2026-04-23 21:31:00.579383,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1195,Doctor spent very little time with me,2026-04-23 21:31:00.564819,Negative,-0.171875,Waiting Time,General,CSV Upload
+1194,The billing process was confusing,2026-04-23 21:31:00.554338,Negative,-0.3,Billing,General,CSV Upload
+1193,Staff was compassionate and caring,2026-04-23 21:31:00.543664,Neutral,0.0,Staff Behavior,General,CSV Upload
+1192,Long wait times for test results,2026-04-23 21:31:00.529431,Neutral,-0.05,Waiting Time,General,CSV Upload
+1191,The procedure was explained clearly,2026-04-23 21:31:00.514742,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1190,Great communication from the medical team,2026-04-23 21:31:00.504813,Positive,0.4,General Feedback,General,CSV Upload
+1189,The waiting area was dirty and uncomfortable,2026-04-23 21:31:00.496853,Negative,-0.55,Waiting Time,General,CSV Upload
+1188,My medication cost was surprisingly high,2026-04-23 21:31:00.486322,Positive,0.16,Billing,General,CSV Upload
+1187,The receptionist was very helpful and friendly,2026-04-23 21:31:00.478006,Positive,0.2875,Staff Behavior,General,CSV Upload
+1186,"Excellent treatment, I'm feeling much better",2026-04-23 21:31:00.466709,Positive,0.75,Treatment Quality,General,CSV Upload
+1185,Hospital room was spotless and well-maintained,2026-04-23 21:31:00.454485,Neutral,0.0,General Feedback,General,CSV Upload
+1184,The nurses were rude and dismissive,2026-04-23 21:31:00.445885,Negative,-0.3,Staff Behavior,General,CSV Upload
+1183,Billing department made errors in my insurance claim,2026-04-23 21:31:00.435462,Neutral,0.0,Billing,General,CSV Upload
+1182,Had to wait over an hour for my appointment,2026-04-23 21:31:00.424131,Neutral,0.0,Waiting Time,General,CSV Upload
+1181,The doctor was amazing and very thorough,2026-04-23 21:31:00.411751,Positive,0.4,Staff Behavior,General,CSV Upload
+1180,The facility needs better maintenance,2026-04-23 21:31:00.143717,Positive,0.5,General Feedback,General,CSV Upload
+1179,Treatment plan was effective,2026-04-23 21:31:00.129289,Positive,0.6,Treatment Quality,General,CSV Upload
+1178,Appointment scheduling was efficient,2026-04-23 21:31:00.114716,Neutral,0.0,Waiting Time,General,CSV Upload
+1177,The nurse went above and beyond,2026-04-23 21:31:00.102064,Neutral,0.0,Staff Behavior,General,CSV Upload
+1176,Clean and organized facility,2026-04-23 21:31:00.089123,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1175,Doctor spent very little time with me,2026-04-23 21:31:00.076935,Negative,-0.171875,Waiting Time,General,CSV Upload
+1174,The billing process was confusing,2026-04-23 21:31:00.062991,Negative,-0.3,Billing,General,CSV Upload
+1173,Staff was compassionate and caring,2026-04-23 21:31:00.050134,Neutral,0.0,Staff Behavior,General,CSV Upload
+1172,Long wait times for test results,2026-04-23 21:31:00.036612,Neutral,-0.05,Waiting Time,General,CSV Upload
+1171,The procedure was explained clearly,2026-04-23 21:31:00.026748,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1170,Great communication from the medical team,2026-04-23 21:31:00.014652,Positive,0.4,General Feedback,General,CSV Upload
+1169,The waiting area was dirty and uncomfortable,2026-04-23 21:31:00.001391,Negative,-0.55,Waiting Time,General,CSV Upload
+1168,My medication cost was surprisingly high,2026-04-23 21:30:59.992542,Positive,0.16,Billing,General,CSV Upload
+1167,The receptionist was very helpful and friendly,2026-04-23 21:30:59.980371,Positive,0.2875,Staff Behavior,General,CSV Upload
+1166,"Excellent treatment, I'm feeling much better",2026-04-23 21:30:59.966911,Positive,0.75,Treatment Quality,General,CSV Upload
+1165,Hospital room was spotless and well-maintained,2026-04-23 21:30:59.957311,Neutral,0.0,General Feedback,General,CSV Upload
+1164,The nurses were rude and dismissive,2026-04-23 21:30:59.947556,Negative,-0.3,Staff Behavior,General,CSV Upload
+1163,Billing department made errors in my insurance claim,2026-04-23 21:30:59.936364,Neutral,0.0,Billing,General,CSV Upload
+1162,Had to wait over an hour for my appointment,2026-04-23 21:30:59.925478,Neutral,0.0,Waiting Time,General,CSV Upload
+1161,The doctor was amazing and very thorough,2026-04-23 21:30:59.911279,Positive,0.4,Staff Behavior,General,CSV Upload
+1160,The facility needs better maintenance,2026-04-23 21:30:59.647209,Positive,0.5,General Feedback,General,CSV Upload
+1159,Treatment plan was effective,2026-04-23 21:30:59.633939,Positive,0.6,Treatment Quality,General,CSV Upload
+1158,Appointment scheduling was efficient,2026-04-23 21:30:59.620867,Neutral,0.0,Waiting Time,General,CSV Upload
+1157,The nurse went above and beyond,2026-04-23 21:30:59.610431,Neutral,0.0,Staff Behavior,General,CSV Upload
+1156,Clean and organized facility,2026-04-23 21:30:59.596630,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1155,Doctor spent very little time with me,2026-04-23 21:30:59.583833,Negative,-0.171875,Waiting Time,General,CSV Upload
+1154,The billing process was confusing,2026-04-23 21:30:59.568203,Negative,-0.3,Billing,General,CSV Upload
+1153,Staff was compassionate and caring,2026-04-23 21:30:59.557529,Neutral,0.0,Staff Behavior,General,CSV Upload
+1152,Long wait times for test results,2026-04-23 21:30:59.543932,Neutral,-0.05,Waiting Time,General,CSV Upload
+1151,The procedure was explained clearly,2026-04-23 21:30:59.526832,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1150,Great communication from the medical team,2026-04-23 21:30:59.514887,Positive,0.4,General Feedback,General,CSV Upload
+1149,The waiting area was dirty and uncomfortable,2026-04-23 21:30:59.501353,Negative,-0.55,Waiting Time,General,CSV Upload
+1148,My medication cost was surprisingly high,2026-04-23 21:30:59.488924,Positive,0.16,Billing,General,CSV Upload
+1147,The receptionist was very helpful and friendly,2026-04-23 21:30:59.479207,Positive,0.2875,Staff Behavior,General,CSV Upload
+1146,"Excellent treatment, I'm feeling much better",2026-04-23 21:30:59.468021,Positive,0.75,Treatment Quality,General,CSV Upload
+1145,Hospital room was spotless and well-maintained,2026-04-23 21:30:59.457377,Neutral,0.0,General Feedback,General,CSV Upload
+1144,The nurses were rude and dismissive,2026-04-23 21:30:59.448925,Negative,-0.3,Staff Behavior,General,CSV Upload
+1143,Billing department made errors in my insurance claim,2026-04-23 21:30:59.436634,Neutral,0.0,Billing,General,CSV Upload
+1142,Had to wait over an hour for my appointment,2026-04-23 21:30:59.425478,Neutral,0.0,Waiting Time,General,CSV Upload
+1141,The doctor was amazing and very thorough,2026-04-23 21:30:59.412289,Positive,0.4,Staff Behavior,General,CSV Upload
+1140,The facility needs better maintenance,2026-04-23 21:30:59.147615,Positive,0.5,General Feedback,General,CSV Upload
+1139,Treatment plan was effective,2026-04-23 21:30:59.134032,Positive,0.6,Treatment Quality,General,CSV Upload
+1138,Appointment scheduling was efficient,2026-04-23 21:30:59.124198,Neutral,0.0,Waiting Time,General,CSV Upload
+1137,The nurse went above and beyond,2026-04-23 21:30:59.110295,Neutral,0.0,Staff Behavior,General,CSV Upload
+1136,Clean and organized facility,2026-04-23 21:30:59.095868,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1135,Doctor spent very little time with me,2026-04-23 21:30:59.079062,Negative,-0.171875,Waiting Time,General,CSV Upload
+1134,The billing process was confusing,2026-04-23 21:30:59.068044,Negative,-0.3,Billing,General,CSV Upload
+1133,Staff was compassionate and caring,2026-04-23 21:30:59.057484,Neutral,0.0,Staff Behavior,General,CSV Upload
+1132,Long wait times for test results,2026-04-23 21:30:59.044146,Neutral,-0.05,Waiting Time,General,CSV Upload
+1131,The procedure was explained clearly,2026-04-23 21:30:59.030333,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1130,Great communication from the medical team,2026-04-23 21:30:59.018967,Positive,0.4,General Feedback,General,CSV Upload
+1129,The waiting area was dirty and uncomfortable,2026-04-23 21:30:59.007283,Negative,-0.55,Waiting Time,General,CSV Upload
+1128,My medication cost was surprisingly high,2026-04-23 21:30:58.998228,Positive,0.16,Billing,General,CSV Upload
+1127,The receptionist was very helpful and friendly,2026-04-23 21:30:58.986094,Positive,0.2875,Staff Behavior,General,CSV Upload
+1126,"Excellent treatment, I'm feeling much better",2026-04-23 21:30:58.975311,Positive,0.75,Treatment Quality,General,CSV Upload
+1125,Hospital room was spotless and well-maintained,2026-04-23 21:30:58.964691,Neutral,0.0,General Feedback,General,CSV Upload
+1124,The nurses were rude and dismissive,2026-04-23 21:30:58.954403,Negative,-0.3,Staff Behavior,General,CSV Upload
+1123,Billing department made errors in my insurance claim,2026-04-23 21:30:58.944061,Neutral,0.0,Billing,General,CSV Upload
+1122,Had to wait over an hour for my appointment,2026-04-23 21:30:58.933773,Neutral,0.0,Waiting Time,General,CSV Upload
+1121,The doctor was amazing and very thorough,2026-04-23 21:30:58.918468,Positive,0.4,Staff Behavior,General,CSV Upload
+1120,The facility needs better maintenance,2026-04-23 21:30:58.651769,Positive,0.5,General Feedback,General,CSV Upload
+1119,Treatment plan was effective,2026-04-23 21:30:58.638678,Positive,0.6,Treatment Quality,General,CSV Upload
+1118,Appointment scheduling was efficient,2026-04-23 21:30:58.626968,Neutral,0.0,Waiting Time,General,CSV Upload
+1117,The nurse went above and beyond,2026-04-23 21:30:58.613723,Neutral,0.0,Staff Behavior,General,CSV Upload
+1116,Clean and organized facility,2026-04-23 21:30:58.600258,Positive,0.3666666666666667,Cleanliness,General,CSV Upload
+1115,Doctor spent very little time with me,2026-04-23 21:30:58.586319,Negative,-0.171875,Waiting Time,General,CSV Upload
+1114,The billing process was confusing,2026-04-23 21:30:58.572277,Negative,-0.3,Billing,General,CSV Upload
+1113,Staff was compassionate and caring,2026-04-23 21:30:58.560472,Neutral,0.0,Staff Behavior,General,CSV Upload
+1112,Long wait times for test results,2026-04-23 21:30:58.545661,Neutral,-0.05,Waiting Time,General,CSV Upload
+1111,The procedure was explained clearly,2026-04-23 21:30:58.529242,Positive,0.10000000000000002,Treatment Quality,General,CSV Upload
+1110,Great communication from the medical team,2026-04-23 21:30:58.518112,Positive,0.4,General Feedback,General,CSV Upload
+1109,The waiting area was dirty and uncomfortable,2026-04-23 21:30:58.507393,Negative,-0.55,Waiting Time,General,CSV Upload
